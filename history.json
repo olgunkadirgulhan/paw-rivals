@@ -5018,6 +5018,22 @@
       ],
       "room": "library",
       "seed": 413617
+    },
+    {
+      "id": "DWt0NqlHsUM",
+      "date": "2026-11-28 20:19",
+      "kind": "short",
+      "title": "POV: Your Cat vs Your Dog (Glass & Sticky Notes) 🐾",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "tux",
+      "dog": "pepper",
+      "gags": [
+        "cup",
+        "p_stickynotes"
+      ],
+      "room": "hotel",
+      "seed": 13533
     }
   ]
 }
