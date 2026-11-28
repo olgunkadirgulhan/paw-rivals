@@ -5002,6 +5002,22 @@
       ],
       "room": "greenhouse",
       "seed": 789774
+    },
+    {
+      "id": "MN4706HnrsY",
+      "date": "2026-11-28 19:20",
+      "kind": "short",
+      "title": "Cats vs Dogs: Doorbell & Soccer Ball Edition 😹",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "shadow",
+      "dog": "max",
+      "gags": [
+        "doorbell",
+        "p_soccer"
+      ],
+      "room": "library",
+      "seed": 413617
     }
   ]
 }
