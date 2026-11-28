@@ -4985,6 +4985,23 @@
       ],
       "room": "cafe",
       "seed": 656787
+    },
+    {
+      "id": "U2JgGlcDo-k",
+      "date": "2026-11-28 18:20",
+      "kind": "short",
+      "title": "Cat vs Dog Reaction: Bath & Trumpet 😳",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ginger",
+      "dog": "beagle",
+      "gags": [
+        "bath",
+        "p_trumpet",
+        "p_sock"
+      ],
+      "room": "greenhouse",
+      "seed": 789774
     }
   ]
 }
