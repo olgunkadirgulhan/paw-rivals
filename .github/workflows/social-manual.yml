@@ -1,0 +1,14 @@
+name: social-manual
+# Elle hazırlanmış tek bir Reel'i (manual/video.mp4 + manual/post.json) social-hub'ın alacağı 'social-*' artifact'ı olarak yayınlar.
+on:
+  workflow_dispatch:
+jobs:
+  emit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/upload-artifact@v5
+        with:
+          name: social-${{ github.run_id }}
+          path: manual/
+          retention-days: 3
