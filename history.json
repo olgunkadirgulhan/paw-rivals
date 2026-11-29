@@ -5050,6 +5050,22 @@
       ],
       "room": "cafe",
       "seed": 703786
+    },
+    {
+      "id": "ER-njsGtkkM",
+      "date": "2026-11-29 17:20",
+      "kind": "short",
+      "title": "Same Situation, Cat vs Dog: Vacuum & Noodles 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "nala",
+      "dog": "teddy",
+      "gags": [
+        "vacuum",
+        "p_noodles"
+      ],
+      "room": "diner",
+      "seed": 848365
     }
   ]
 }
