@@ -5034,6 +5034,22 @@
       ],
       "room": "hotel",
       "seed": 13533
+    },
+    {
+      "id": "d7m4hiNpmUE",
+      "date": "2026-11-29 14:19",
+      "kind": "short",
+      "title": "CAT vs DOG (Mail & Laser) 🐱🐶",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "smokey",
+      "dog": "ace",
+      "gags": [
+        "mail",
+        "laser"
+      ],
+      "room": "cafe",
+      "seed": 703786
     }
   ]
 }
