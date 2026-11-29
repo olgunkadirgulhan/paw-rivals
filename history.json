@@ -5099,6 +5099,23 @@
       ],
       "room": "bedroom",
       "seed": 831240
+    },
+    {
+      "id": "RGRHCUqP8Rk",
+      "date": "2026-11-29 20:20",
+      "kind": "short",
+      "title": "Which Pet Wins? Cucumber & Fruit Bowl 🏆",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "patches",
+      "dog": "ace",
+      "gags": [
+        "cucumber",
+        "p_fruitbowl",
+        "p_broom"
+      ],
+      "room": "studio",
+      "seed": 372541
     }
   ]
 }
