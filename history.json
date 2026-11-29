@@ -5082,6 +5082,23 @@
       ],
       "room": "studio",
       "seed": 640726
+    },
+    {
+      "id": "l5-Tigh9wcQ",
+      "date": "2026-11-29 19:21",
+      "kind": "short",
+      "title": "How Cats vs Dogs React to Birthday Cake & Bubbles 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "tux",
+      "dog": "pepper",
+      "gags": [
+        "cake",
+        "bubbles",
+        "p_pillow"
+      ],
+      "room": "bedroom",
+      "seed": 831240
     }
   ]
 }
