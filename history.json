@@ -5116,6 +5116,102 @@
       ],
       "room": "studio",
       "seed": 372541
+    },
+    {
+      "id": "PrWmmw1J72U",
+      "date": "2026-11-30 02:45",
+      "kind": "episode",
+      "title": "Cat vs Dog Tournament: Quarterfinals to the Final 🏆 | Paw Rivals Ep 15",
+      "privacy": "public",
+      "items": [
+        [
+          "bath"
+        ],
+        [
+          "p_boomerang"
+        ],
+        [
+          "p_fireplace"
+        ],
+        [
+          "box"
+        ],
+        [
+          "mail"
+        ],
+        [
+          "food"
+        ],
+        [
+          "cup"
+        ],
+        [
+          "p_snow"
+        ],
+        [
+          "p_stickers"
+        ],
+        [
+          "fish"
+        ],
+        [
+          "p_xmastree"
+        ],
+        [
+          "p_sled"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "tux",
+          "dog": "beagle",
+          "gags": [
+            "bath",
+            "p_boomerang",
+            "p_fireplace"
+          ],
+          "room": "bedroom",
+          "seed": 194738
+        },
+        {
+          "format": "catdog",
+          "cat": "luna",
+          "dog": "corgi",
+          "gags": [
+            "box",
+            "mail",
+            "food"
+          ],
+          "room": "bathroom",
+          "seed": 946354
+        },
+        {
+          "format": "catdog",
+          "cat": "bean",
+          "dog": "pepper",
+          "gags": [
+            "cup",
+            "p_snow",
+            "p_stickers"
+          ],
+          "room": "kitchen",
+          "seed": 950141
+        },
+        {
+          "format": "catdog",
+          "cat": "mochi",
+          "dog": "cloud",
+          "gags": [
+            "fish",
+            "p_xmastree",
+            "p_sled"
+          ],
+          "room": "office",
+          "seed": 771949
+        }
+      ],
+      "kurgu": "tournament"
     }
   ]
 }
