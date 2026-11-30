@@ -5248,6 +5248,23 @@
       ],
       "room": "kitchen",
       "seed": 763843
+    },
+    {
+      "id": "6nbrrhgZFV8",
+      "date": "2026-11-30 19:20",
+      "kind": "short",
+      "title": "Cat Logic vs Dog Logic: Goldfish & Piano 🤣",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "bean",
+      "dog": "pepper",
+      "gags": [
+        "fish",
+        "p_piano",
+        "p_basket"
+      ],
+      "room": "cafe",
+      "seed": 83371
     }
   ]
 }
