@@ -23,7 +23,10 @@ TITLES = {
                'POV: Your Cat vs Your Dog ({g}) 🐾', 'Same Situation, Cat vs Dog: {g} 😂',
                # 2026-11-05: karakter adlı başlıklar (Bloop'ta 'Nova: Normal vs Psycho' 37K) → isimler öne
                '{cat} the Cat vs {dog} the Dog: {g} 😂', '{cat} vs {dog}: Who Handled {g} Better? 🐾',
-               'Team {cat} or Team {dog}? {g} 🤔'],
+               'Team {cat} or Team {dog}? {g} 🤔',
+               # 2026-11-30 yeni başlık formatları (kendi izlenmesine göre otomatik ağırlık alır)
+               'Cat vs Dog: Who Handled {g} Better? 🏆', 'Cats Do This, Dogs Do That: {g} 😂', 'Rate the Cat and the Dog 1-10: {g} ⭐',
+               '{cat} vs {dog}: Same Problem, Different Pet 😂 ({g})'],
 }
 TAGS = {'catdog': 'catvsdog'}
 

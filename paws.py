@@ -42,6 +42,11 @@ CATS = {
     'nala': dict(name='Nala', color=(240, 236, 228), light=(255, 255, 255), eye=(240, 190, 60), mark='calico'),
     'bean': dict(name='Bean', color=(32, 32, 38), light=(255, 255, 255), eye=(240, 200, 60), mark='cow'),
     'sage': dict(name='Sage', color=(225, 218, 205), light=(245, 240, 232), eye=(90, 170, 240), mark='points', point=(70, 62, 58)),
+    # 2026-11-30 yeni oyuncular
+    'biscotti': dict(name='Biscotti', color=(232, 196, 150), light=(252, 240, 222), eye=(110, 190, 90), mark='tabby'),
+    'storm': dict(name='Storm', color=(110, 115, 135), light=(200, 205, 220), eye=(250, 205, 50), mark='tux'),
+    'peanut': dict(name='Peanut', color=(250, 245, 238), light=(255, 255, 255), eye=(80, 150, 240), mark='calico'),
+    'ziggy': dict(name='Ziggy', color=(60, 58, 64), light=(250, 250, 250), eye=(130, 210, 110), mark='cow'),
 }
 DOGS = {
     'goldie': dict(name='Goldie', color=(228, 172, 92), light=(250, 225, 180), eye=(70, 45, 30), mark=None),
@@ -59,6 +64,11 @@ DOGS = {
     'teddy': dict(name='Teddy', color=(192, 150, 112), light=(242, 222, 195), eye=(50, 35, 25), mark='patch'),
     'ace': dict(name='Ace', color=(62, 58, 66), light=(215, 170, 115), eye=(55, 35, 25), mark='saddle'),
     'domino': dict(name='Domino', color=(250, 250, 250), light=(255, 255, 255), eye=(55, 35, 25), mark='spots'),
+    # 2026-11-30 yeni oyuncular
+    'nugget': dict(name='Nugget', color=(240, 190, 110), light=(255, 245, 225), eye=(55, 35, 25), mark=None),
+    'bandit': dict(name='Bandit', color=(70, 72, 82), light=(240, 240, 245), eye=(110, 180, 245), mark='mask'),
+    'maple': dict(name='Maple', color=(170, 85, 45), light=(250, 235, 215), eye=(55, 35, 25), mark='patch'),
+    'ollie': dict(name='Ollie', color=(245, 240, 232), light=(255, 255, 255), eye=(50, 35, 25), mark='saddle'),
 }
 
 # (üst etiket, alt etiket, kapanış sorusu, üst panel türü, alt panel türü)
@@ -2127,6 +2137,22 @@ PROWS5 = [
     ('partyhat', 'WHEN THE NEW YEAR COUNTDOWN STARTS', 'New Year Countdown', 'hat', (250, 200, 60), (60, 60, 160), None, '', 'sleep_on', 'bark', 'WAKE ME NEXT YEAR.', 'TEN! NINE! WOOF!'),
 ]
 register_pfactory(PROWS5, debut0='2026-11-02', per_group=50)
+
+# 2026-11-30 (kullanıcı: yeni sahneler) günlük hayat + Aralık/yılbaşı
+PROWS6 = [
+    ('doorbellcam', 'WHEN THE DOORBELL CAMERA BEEPS', 'Doorbell Camera', 'box', (60, 60, 70), (80, 200, 240), None, '', 'stare', 'bark', 'I SEE YOU.', 'INTRUDER ALERT!'),
+    ('zoomcall', 'WHEN YOU ARE ON A VIDEO CALL', 'Video Call', 'box', (40, 40, 48), (90, 160, 240), None, 'ZOOM', 'sit_in', 'zoomies', 'MY MEETING NOW.', 'HI EVERYONE!'),
+    ('groceries', 'WHEN YOU BRING HOME GROCERIES', 'Grocery Bag', 'box', (210, 170, 110), (80, 170, 70), None, '', 'sit_in', 'chew', 'MY BAG.', 'DID YOU GET ME TREATS?'),
+    ('airfryer', 'WHEN THE AIR FRYER BEEPS', 'Air Fryer', 'box', (40, 40, 45), (255, 140, 40), None, '', 'ignore', 'love', 'WAKE ME AT DINNER.', 'SMELLS AMAZING!'),
+    ('newcouch', 'WHEN THE NEW COUCH ARRIVES', 'New Couch', 'box', (120, 140, 170), (240, 240, 245), None, '', 'knock', 'roll', 'SCRATCH POST.', 'MY BED NOW!'),
+    ('suitcase2', 'WHEN YOU START PACKING', 'Suitcase', 'box', (60, 90, 160), (250, 250, 250), None, '', 'sit_in', 'scared', 'TAKE ME TOO.', 'YOU ARE LEAVING?!'),
+    ('robotvac', 'WHEN THE ROBOT VACUUM STARTS', 'Robot Vacuum', 'disc', (50, 50, 60), (60, 200, 240), None, '', 'stare', 'bark', 'I WILL RIDE IT.', 'MONSTER!'),
+    ('treatjar', 'WHEN YOU SHAKE THE TREAT JAR', 'Treat Jar', 'bottle', (200, 230, 255), (200, 140, 80), None, 'TREATS', 'stare', 'zoomies', 'I HEARD THAT.', 'TREATS!!!'),
+    ('icecream2', 'WHEN YOU EAT ICE CREAM', 'Ice Cream', 'cup', (250, 220, 230), (240, 120, 160), None, '', 'ignore', 'love', 'NOT IMPRESSED.', 'ONE LICK PLEASE!'),
+    ('advent', 'WHEN YOU OPEN THE ADVENT CALENDAR', 'Advent Calendar', 'box', (200, 40, 50), (250, 210, 60), None, '24', 'knock', 'dig', 'ALL 24. NOW.', 'DOOR 1 IS MINE!'),
+    ('blanket', 'WHEN THE WARM BLANKET COMES OUT', 'Warm Blanket', 'box', (200, 120, 90), (250, 240, 230), None, '', 'sleep_on', 'roll', 'MINE. FOREVER.', 'BURRITO MODE!'),
+]
+register_pfactory(PROWS6, debut0='2026-12-01', per_group=4)
 for _k in ('xmastree', 'ornament', 'wrapping', 'presents', 'santahat', 'stocking', 'xmaslights', 'santacookies',
            'gingerbread', 'uglysweater', 'candycane'):
     GAGS['p_' + _k]['months'] = (11, 12)
