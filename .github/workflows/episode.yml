@@ -2,8 +2,10 @@ name: episode
 # Uzun bölüm (yatay, 7 karşılaşma x 3 durum): haftada 3 (Pzt + Çar + Cmt 21:00 UTC). episode.py 1,5 gün kuralıyla korur
 on:
   schedule:
-    - cron: "0 21 * * 0"   # 2026-11-02: haftada 1 (bölümler 54-366 izlenme) → API kotası günde 5 Short için
-    - cron: "0 23 * * 0"   # yedek; bölüm çıktıysa episode.py atlar
+    - cron: "0 21 * * 0,2,4"   # 2026-11-30: haftada 3 uzun (Short 5→3/gün kota açtı)
+    # eski:   # 2026-11-02: haftada 1 (bölümler 54-366 izlenme) → API kotası günde 5 Short için
+    - cron: "0 23 * * 0,2,4"
+    # eski:   # yedek; bölüm çıktıysa episode.py atlar
   workflow_dispatch:
     inputs:
       privacy:

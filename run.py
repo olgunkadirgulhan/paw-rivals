@@ -35,6 +35,9 @@ def load():
 PRIOR = {}
 
 
+_VIEWS, _GCOUNT = {}, {}   # 2026-11-30: son 200 Short'un izlenmesi + durum başına video sayısı
+
+
 def performance(hist):
     """Kendi videolarımızın izlenmeleri (en az 20 saatlik olanlar) → format ve gag başına ortalama.
     YouTube'a erişilemezse boş döner; seçim o zaman PRIOR ile yapılır."""
@@ -43,12 +46,15 @@ def performance(hist):
         if not upload.configured():
             return {}, {}
         now = datetime.now(timezone.utc)
-        old = [v for v in hist['videos'][-40:] if v.get('kind', 'short') == 'short' and v.get('format')
+        old = [v for v in hist['videos'][-200:] if v.get('kind', 'short') == 'short' and v.get('format')
                and (now - datetime.strptime(v['date'], '%Y-%m-%d %H:%M').replace(tzinfo=timezone.utc)).total_seconds() > 20 * 3600]
         if not old:
             return {}, {}
-        items = upload.client().videos().list(part='statistics', id=','.join(v['id'] for v in old)).execute()['items']
-        views = {i['id']: int(i['statistics'].get('viewCount', 0)) for i in items}
+        views = {}
+        for i in range(0, len(old), 50):
+            for it in upload.client().videos().list(part='statistics', id=','.join(v['id'] for v in old[i:i + 50])).execute()['items']:
+                views[it['id']] = int(it['statistics'].get('viewCount', 0))
+        _VIEWS.update(views)
     except Exception as e:
         print('performans okunamadı:', str(e)[:150]); return {}, {}
     fmt, gag = {}, {}
@@ -57,6 +63,7 @@ def performance(hist):
             fmt.setdefault(v['format'], []).append(views[v['id']])
             for g in v['gags']:
                 gag.setdefault(g, []).append(views[v['id']])
+                _GCOUNT[g] = _GCOUNT.get(g, 0) + 1
     avg = lambda d: {k: sum(x) / len(x) for k, x in d.items()}
     return avg(fmt), avg(gag)
 
@@ -74,7 +81,7 @@ def title_weights(hist, tmpls):
         import re as _re, statistics as st, upload
         if not upload.configured(): return _TW
         now = datetime.now(timezone.utc)
-        old = [v for v in hist['videos'][-80:] if v.get('kind', 'short') == 'short' and v.get('title')
+        old = [v for v in hist['videos'][-200:] if v.get('kind', 'short') == 'short' and v.get('title')
                and (now - datetime.strptime(v['date'], '%Y-%m-%d %H:%M').replace(tzinfo=timezone.utc)).total_seconds() > 20 * 3600]
         views = {}
         for i in range(0, len(old), 50):
@@ -89,7 +96,7 @@ def title_weights(hist, tmpls):
         allv = [x for xs in by.values() for x in xs]
         if len(allv) < 10: return _TW
         m = st.median(allv)
-        _TW = [max(0.15, min(3.0, st.median(by[k]) / m)) if len(by.get(k, [])) >= 2 else 1.0 for k in range(len(tmpls))]
+        _TW = [max(0.1, min(6.0, (st.median(by[k]) / m) ** 1.5)) if len(by.get(k, [])) >= 2 else 1.0 for k in range(len(tmpls))]
         print('başlık ağırlıkları:', ', '.join(f'{tmpls[k][:22]}={w:.2f}' for k, w in enumerate(_TW)))
     except Exception as e:
         print('başlık ağırlıkları okunamadı:', str(e)[:150])
@@ -161,6 +168,13 @@ def pick_plan(hist, rnd, perf=({}, {})):
     pool = [k for k, g in paws.GAGS.items() if month in g.get('months', range(1, 13))
             and (not g.get('debut') or k in shown or today > g['debut'])]
     gw = dict(zip(pool, weights(pool, gperf)))
+    if len(gperf) >= 20:   # 2026-11-30: ≥2 videoda ortalaması genel ortancanın %40'ının altında kalan durum seçilmez
+        import statistics
+        med = statistics.median(gperf.values())
+        weak = [k for k in pool if _GCOUNT.get(k, 0) >= 2 and gperf.get(k, med) < 0.4 * med]
+        if len(pool) - len(weak) >= 20:
+            for k in weak: gw[k] = 0.0
+            print(f'emekli durum: {len(weak)}', flush=True)
     for k in trend_gags(pool):                          # günün 'cat vs dog …' aramalarında geçen durum 3x
         gw[k] *= 3.0
     # tekrar cezası: son 6 videoda her kullanım ağırlığı 4'te birine indirir, son videodakiler hiç seçilmez;
@@ -249,6 +263,26 @@ def metadata(plan, hist, rnd):
     return title, desc, tags
 
 
+def part2(hist, rnd, plan):
+    """2026-11-30: %15 olasılıkla son 200 videonun hitlerinden (≥3× ortanca) birinin devamı: aynı format + ilk iki durum,
+    yeni karakter/oda/son. Her hit en fazla bir kez devam alır."""
+    import statistics
+    if rnd.random() > 0.15 or len(_VIEWS) < 30:
+        return None
+    med = statistics.median(_VIEWS.values())
+    done = {v.get('part2_of') for v in hist['videos']}
+    hits = sorted((v for v in hist['videos'] if v.get('id') in _VIEWS and _VIEWS[v['id']] >= 3 * med and v['id'] not in done
+                   and v.get('kind', 'short') == 'short' and len(v.get('gags', [])) >= 2 and 'Part 2' not in v.get('title', '')
+                   and all(g in paws.GAGS for g in v['gags'][:2])), key=lambda v: -_VIEWS[v['id']])
+    if not hits:
+        return None
+    h = hits[0]
+    rest = [g for g in plan['gags'] if g not in h['gags'][:2]]
+    plan.update(format=h['format'], gags=h['gags'][:2] + rest[:max(0, len(plan['gags']) - 2)], part2_of=h['id'])
+    print(f"Part 2 of {h['title']} ({_VIEWS[h['id']]} views)", flush=True)
+    return ('Part 2: ' + h['title'])[:100]
+
+
 def main():
     no_upload = '--no-upload' in sys.argv
     hist = load(); rnd = random.Random()
@@ -256,7 +290,10 @@ def main():
     if perf[0]:
         print('format ortalama izlenme:', {k: round(v) for k, v in perf[0].items()}, flush=True)
     plan = pick_plan(hist, rnd, perf)
+    p2 = part2(hist, rnd, plan)
     title, desc, tags = metadata(plan, hist, rnd)
+    if p2:
+        title = p2
     vid_key = datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%S')
     print(f'plan: {plan}\ntitle: {title}', flush=True)
     out = HERE / 'output' / vid_key
