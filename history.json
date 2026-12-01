@@ -5265,6 +5265,22 @@
       ],
       "room": "cafe",
       "seed": 83371
+    },
+    {
+      "id": "0zfmEiHmv3Q",
+      "date": "2026-12-01 17:19",
+      "kind": "short",
+      "title": "Rate the Cat and the Dog 1-10: Glass & Toy Block ⭐",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "smokey",
+      "dog": "goldie",
+      "gags": [
+        "cup",
+        "p_toyblock"
+      ],
+      "room": "studio",
+      "seed": 144088
     }
   ]
 }
