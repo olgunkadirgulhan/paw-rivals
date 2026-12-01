@@ -5299,6 +5299,24 @@
       ],
       "room": "office",
       "seed": 207739
+    },
+    {
+      "id": "30QWZZnzr9Y",
+      "date": "2026-12-01 19:22",
+      "kind": "short",
+      "title": "Part 2: Thunder & Piano: Cat vs Dog 🐶🐱",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "pumpkin",
+      "dog": "choco",
+      "gags": [
+        "thunder",
+        "p_piano",
+        "vacuum"
+      ],
+      "room": "kitchen",
+      "seed": 639847,
+      "part2_of": "hAtQMAnqzTs"
     }
   ]
 }
