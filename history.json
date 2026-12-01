@@ -5281,6 +5281,24 @@
       ],
       "room": "studio",
       "seed": 144088
+    },
+    {
+      "id": "86Ja1e7KnwA",
+      "date": "2026-12-01 18:21",
+      "kind": "short",
+      "title": "Same Situation, Cat vs Dog: Box & Yoga Mat 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ziggy",
+      "dog": "cloud",
+      "gags": [
+        "box",
+        "p_yogamat",
+        "thunder",
+        "p_lamp"
+      ],
+      "room": "office",
+      "seed": 207739
     }
   ]
 }
