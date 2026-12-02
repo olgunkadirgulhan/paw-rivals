@@ -5430,6 +5430,23 @@
       ],
       "room": "living",
       "seed": 672678
+    },
+    {
+      "id": "Ej-asS33dzA",
+      "date": "2026-12-02 19:19",
+      "kind": "short",
+      "title": "Part 2: Same Situation, Cat vs Dog: Birthday Cake & Lava Lamp 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "sage",
+      "dog": "husky",
+      "gags": [
+        "cake",
+        "p_lavalamp"
+      ],
+      "room": "library",
+      "seed": 975088,
+      "part2_of": "U-W-5SFlMyc"
     }
   ]
 }
