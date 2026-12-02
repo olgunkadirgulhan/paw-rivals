@@ -259,6 +259,8 @@ def metadata(plan, hist, rnd):
             f'Starring {cat} the cat and {dog} the dog:\n{lines}\n\n'
             f'{rnd.choice(ASKS)}\n\n'
             f'New Paw Rivals cat vs dog Shorts every day. Subscribe and pick your side! 🐾\n\n'
+            f'🐱 Our cat game on iPhone, The Cat: Rhythm Run (free): https://apps.apple.com/app/id6836345045?pt=youtube&ct=paw\n'
+            f'🎮 Bloop Up: Jelly Climb (free): https://apps.apple.com/app/id6835898817?pt=youtube&ct=paw\n\n'
             f'Make your own cat vs dog video, 3 free videos: https://fennecvideo.com/?tpl=catdog (our tool)\n\n'
             f'#shorts #catvsdog #funnyanimals {tags_h}')
     tags = ['paw rivals', 'cat vs dog', 'cats vs dogs', 'funny cats', 'funny dogs', 'funny animals', 'pet animation',
