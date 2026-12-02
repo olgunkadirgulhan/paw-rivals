@@ -5317,6 +5317,102 @@
       "room": "kitchen",
       "seed": 639847,
       "part2_of": "hAtQMAnqzTs"
+    },
+    {
+      "id": "x02mEPm606w",
+      "date": "2026-12-02 16:58",
+      "kind": "episode",
+      "title": "A Day With a Cat and a Dog: Morning to Night 🐱🐶 | Paw Rivals Ep 16",
+      "privacy": "public",
+      "items": [
+        [
+          "p_glasses"
+        ],
+        [
+          "p_toaster"
+        ],
+        [
+          "mirror"
+        ],
+        [
+          "p_sock"
+        ],
+        [
+          "p_groceries"
+        ],
+        [
+          "cake"
+        ],
+        [
+          "p_marbles"
+        ],
+        [
+          "p_teddy"
+        ],
+        [
+          "bed"
+        ],
+        [
+          "p_chess"
+        ],
+        [
+          "p_easel"
+        ],
+        [
+          "p_glitter"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "tux",
+          "dog": "max",
+          "gags": [
+            "p_glasses",
+            "p_toaster",
+            "mirror"
+          ],
+          "room": "greenhouse",
+          "seed": 889615
+        },
+        {
+          "format": "catdog",
+          "cat": "peanut",
+          "dog": "maple",
+          "gags": [
+            "p_sock",
+            "p_groceries",
+            "cake"
+          ],
+          "room": "bedroom",
+          "seed": 277282
+        },
+        {
+          "format": "catdog",
+          "cat": "tux",
+          "dog": "bandit",
+          "gags": [
+            "p_marbles",
+            "p_teddy",
+            "bed"
+          ],
+          "room": "living",
+          "seed": 16616
+        },
+        {
+          "format": "catdog",
+          "cat": "oreo",
+          "dog": "cloud",
+          "gags": [
+            "p_chess",
+            "p_easel",
+            "p_glitter"
+          ],
+          "room": "kitchen",
+          "seed": 918812
+        }
+      ],
+      "kurgu": "day"
     }
   ]
 }
