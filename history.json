@@ -5413,6 +5413,23 @@
         }
       ],
       "kurgu": "day"
+    },
+    {
+      "id": "OInI-6_UDR8",
+      "date": "2026-12-02 18:20",
+      "kind": "short",
+      "title": "Which Pet Wins? Mail & Compass 🏆",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "oreo",
+      "dog": "max",
+      "gags": [
+        "mail",
+        "p_compass",
+        "p_lemon"
+      ],
+      "room": "living",
+      "seed": 672678
     }
   ]
 }
