@@ -5447,6 +5447,22 @@
       "room": "library",
       "seed": 975088,
       "part2_of": "U-W-5SFlMyc"
+    },
+    {
+      "id": "ZV73sptJpr0",
+      "date": "2026-12-02 20:20",
+      "kind": "short",
+      "title": "Cat vs Dog: Who Handled Doorbell & Video Call Better? 🏆",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "peanut",
+      "dog": "domino",
+      "gags": [
+        "doorbell",
+        "p_zoomcall"
+      ],
+      "room": "garage",
+      "seed": 54363
     }
   ]
 }
