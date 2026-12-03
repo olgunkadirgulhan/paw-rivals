@@ -5463,6 +5463,24 @@
       ],
       "room": "garage",
       "seed": 54363
+    },
+    {
+      "id": "rsfSiDULLh4",
+      "date": "2026-12-03 17:21",
+      "kind": "short",
+      "title": "Cats Do This, Dogs Do That: Bath & Fan 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "milo",
+      "dog": "shiba",
+      "gags": [
+        "bath",
+        "p_fan",
+        "p_headphones",
+        "p_shovel"
+      ],
+      "room": "cafe",
+      "seed": 244787
     }
   ]
 }
