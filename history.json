@@ -5481,6 +5481,23 @@
       ],
       "room": "cafe",
       "seed": 244787
+    },
+    {
+      "id": "Lbhe2WlYxeg",
+      "date": "2026-12-03 18:20",
+      "kind": "short",
+      "title": "Part 2: Cat vs Dog: Thunder & Guitar 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "peanut",
+      "dog": "husky",
+      "gags": [
+        "thunder",
+        "p_guitar"
+      ],
+      "room": "garage",
+      "seed": 922977,
+      "part2_of": "w6FA52yuf3c"
     }
   ]
 }
