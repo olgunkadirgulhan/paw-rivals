@@ -5498,6 +5498,22 @@
       "room": "garage",
       "seed": 922977,
       "part2_of": "w6FA52yuf3c"
+    },
+    {
+      "id": "Md-3W3AyuUM",
+      "date": "2026-12-03 19:20",
+      "kind": "short",
+      "title": "Cat Logic vs Dog Logic: Laser & Pinecone 🤣",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "cocoa",
+      "dog": "corgi",
+      "gags": [
+        "laser",
+        "p_pinecone"
+      ],
+      "room": "hotel",
+      "seed": 616700
     }
   ]
 }
