@@ -5514,6 +5514,102 @@
       ],
       "room": "hotel",
       "seed": 616700
+    },
+    {
+      "id": "sr6_KEZC7Rg",
+      "date": "2026-12-04 10:53",
+      "kind": "episode",
+      "title": "Top 4 Cat vs Dog Chaos Moments, Ranked 🏆 | Paw Rivals Ep 17",
+      "privacy": "public",
+      "items": [
+        [
+          "vacuum"
+        ],
+        [
+          "p_cupcake"
+        ],
+        [
+          "p_tambourine"
+        ],
+        [
+          "p_presents"
+        ],
+        [
+          "p_doorbellcam"
+        ],
+        [
+          "p_airfryer"
+        ],
+        [
+          "p_newcouch"
+        ],
+        [
+          "p_suitcase2"
+        ],
+        [
+          "p_robotvac"
+        ],
+        [
+          "p_treatjar"
+        ],
+        [
+          "p_icecream2"
+        ],
+        [
+          "p_advent"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "oreo",
+          "dog": "cloud",
+          "gags": [
+            "vacuum",
+            "p_cupcake",
+            "p_tambourine"
+          ],
+          "room": "studio",
+          "seed": 484693
+        },
+        {
+          "format": "catdog",
+          "cat": "shadow",
+          "dog": "maple",
+          "gags": [
+            "p_presents",
+            "p_doorbellcam",
+            "p_airfryer"
+          ],
+          "room": "bedroom",
+          "seed": 864859
+        },
+        {
+          "format": "catdog",
+          "cat": "storm",
+          "dog": "max",
+          "gags": [
+            "p_newcouch",
+            "p_suitcase2",
+            "p_robotvac"
+          ],
+          "room": "garage",
+          "seed": 163806
+        },
+        {
+          "format": "catdog",
+          "cat": "shadow",
+          "dog": "bruno",
+          "gags": [
+            "p_treatjar",
+            "p_icecream2",
+            "p_advent"
+          ],
+          "room": "diner",
+          "seed": 336985
+        }
+      ],
+      "kurgu": "ranked"
     }
   ]
 }
