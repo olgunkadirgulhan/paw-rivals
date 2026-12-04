@@ -5628,6 +5628,22 @@
       ],
       "room": "diner",
       "seed": 46217
+    },
+    {
+      "id": "rVZOsm-DxxI",
+      "date": "2026-12-04 18:20",
+      "kind": "short",
+      "title": "Rate the Cat and the Dog 1-10: Cucumber & Ice Cube ⭐",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "sage",
+      "dog": "domino",
+      "gags": [
+        "cucumber",
+        "p_icecube"
+      ],
+      "room": "cafe",
+      "seed": 876025
     }
   ]
 }
