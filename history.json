@@ -5644,6 +5644,24 @@
       ],
       "room": "cafe",
       "seed": 876025
+    },
+    {
+      "id": "SC9i_M-hl6c",
+      "date": "2026-12-04 19:23",
+      "kind": "short",
+      "title": "Cats vs Dogs: Birthday Cake & Flashlight Edition 😹",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "shadow",
+      "dog": "nugget",
+      "gags": [
+        "cake",
+        "p_flashlight",
+        "p_puck",
+        "p_hairdryer"
+      ],
+      "room": "hotel",
+      "seed": 749772
     }
   ]
 }
