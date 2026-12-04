@@ -5610,6 +5610,24 @@
         }
       ],
       "kurgu": "ranked"
+    },
+    {
+      "id": "w1CL6I7WSkk",
+      "date": "2026-12-04 17:21",
+      "kind": "short",
+      "title": "Cat Logic vs Dog Logic: Box & Cookie Jar 🤣",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "luna",
+      "dog": "max",
+      "gags": [
+        "box",
+        "p_cookiejar",
+        "p_papercrown",
+        "p_picklejar"
+      ],
+      "room": "diner",
+      "seed": 46217
     }
   ]
 }
