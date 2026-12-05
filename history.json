@@ -5662,6 +5662,24 @@
       ],
       "room": "hotel",
       "seed": 749772
+    },
+    {
+      "id": "F54FJPWXn5A",
+      "date": "2026-12-05 17:20",
+      "kind": "short",
+      "title": "Part 2: How Cats vs Dogs React to Thunder & Gumball 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "nala",
+      "dog": "bandit",
+      "gags": [
+        "thunder",
+        "p_gumball",
+        "mirror"
+      ],
+      "room": "library",
+      "seed": 922442,
+      "part2_of": "wO_qqE4AQ70"
     }
   ]
 }
