@@ -5680,6 +5680,24 @@
       "room": "library",
       "seed": 922442,
       "part2_of": "wO_qqE4AQ70"
+    },
+    {
+      "id": "3MUa_T2vbCo",
+      "date": "2026-12-05 18:21",
+      "kind": "short",
+      "title": "CAT vs DOG (Bath & Teddy) 🐱🐶",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "shadow",
+      "dog": "ollie",
+      "gags": [
+        "bath",
+        "p_teddy",
+        "p_kiwi",
+        "p_puzzle"
+      ],
+      "room": "bathroom",
+      "seed": 427401
     }
   ]
 }
