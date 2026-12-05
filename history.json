@@ -5698,6 +5698,22 @@
       ],
       "room": "bathroom",
       "seed": 427401
+    },
+    {
+      "id": "HYYYAACWf2M",
+      "date": "2026-12-05 19:20",
+      "kind": "short",
+      "title": "Team Cat or Team Dog? Vacuum & Night Light 🤔",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "sage",
+      "dog": "corgi",
+      "gags": [
+        "vacuum",
+        "p_nightlight"
+      ],
+      "room": "office",
+      "seed": 448266
     }
   ]
 }
