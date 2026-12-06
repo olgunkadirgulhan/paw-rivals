@@ -5748,6 +5748,23 @@
       ],
       "room": "greenhouse",
       "seed": 744504
+    },
+    {
+      "id": "IRqFCDWHxZI",
+      "date": "2026-12-06 19:20",
+      "kind": "short",
+      "title": "POV: Your Cat vs Your Dog (Mail & Slipper) 🐾",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "pumpkin",
+      "dog": "ollie",
+      "gags": [
+        "mail",
+        "p_slipper",
+        "p_golfball"
+      ],
+      "room": "cafe",
+      "seed": 54554
     }
   ]
 }
