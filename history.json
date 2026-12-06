@@ -5714,6 +5714,22 @@
       ],
       "room": "office",
       "seed": 448266
+    },
+    {
+      "id": "4tDXAQeu3JI",
+      "date": "2026-12-06 17:19",
+      "kind": "short",
+      "title": "Cat vs Dog Reaction: Doorbell & Pretzel 😳",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "luna",
+      "dog": "teddy",
+      "gags": [
+        "doorbell",
+        "p_pretzel"
+      ],
+      "room": "bathroom",
+      "seed": 968297
     }
   ]
 }
