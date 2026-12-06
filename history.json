@@ -5730,6 +5730,24 @@
       ],
       "room": "bathroom",
       "seed": 968297
+    },
+    {
+      "id": "7FzAE553-5Y",
+      "date": "2026-12-06 18:21",
+      "kind": "short",
+      "title": "Which Pet Wins? Goldfish & Paper Plane 🏆",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "shadow",
+      "dog": "bruno",
+      "gags": [
+        "fish",
+        "p_paperplane",
+        "p_snowglobe",
+        "p_teapot"
+      ],
+      "room": "greenhouse",
+      "seed": 744504
     }
   ]
 }
