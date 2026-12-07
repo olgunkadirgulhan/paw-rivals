@@ -5765,6 +5765,102 @@
       ],
       "room": "cafe",
       "seed": 54554
+    },
+    {
+      "id": "sz-OyEQSWmE",
+      "date": "2026-12-07 02:42",
+      "kind": "episode",
+      "title": "Garage Chaos: Cats vs Dogs, 12 Situations 😂 | Paw Rivals Ep 18",
+      "privacy": "public",
+      "items": [
+        [
+          "laser"
+        ],
+        [
+          "p_cheese"
+        ],
+        [
+          "p_calculator"
+        ],
+        [
+          "p_blanket"
+        ],
+        [
+          "p_robot"
+        ],
+        [
+          "squeaky"
+        ],
+        [
+          "p_keys"
+        ],
+        [
+          "treat"
+        ],
+        [
+          "p_vase"
+        ],
+        [
+          "p_frisbee"
+        ],
+        [
+          "p_remote"
+        ],
+        [
+          "p_bag"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "peanut",
+          "dog": "nugget",
+          "gags": [
+            "laser",
+            "p_cheese",
+            "p_calculator"
+          ],
+          "room": "garage",
+          "seed": 873558
+        },
+        {
+          "format": "catdog",
+          "cat": "patches",
+          "dog": "pepper",
+          "gags": [
+            "p_blanket",
+            "p_robot",
+            "squeaky"
+          ],
+          "room": "garage",
+          "seed": 438165
+        },
+        {
+          "format": "catdog",
+          "cat": "peanut",
+          "dog": "nugget",
+          "gags": [
+            "p_keys",
+            "treat",
+            "p_vase"
+          ],
+          "room": "garage",
+          "seed": 115460
+        },
+        {
+          "format": "catdog",
+          "cat": "mochi",
+          "dog": "cloud",
+          "gags": [
+            "p_frisbee",
+            "p_remote",
+            "p_bag"
+          ],
+          "room": "garage",
+          "seed": 779852
+        }
+      ],
+      "kurgu": "room"
     }
   ]
 }
