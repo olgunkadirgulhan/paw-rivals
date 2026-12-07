@@ -5893,6 +5893,22 @@
       ],
       "room": "kitchen",
       "seed": 530635
+    },
+    {
+      "id": "a-xeHgcAJvE",
+      "date": "2026-12-07 20:19",
+      "kind": "short",
+      "title": "CAT vs DOG (Pet Carrier & Game Controller) 🐱🐶",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ziggy",
+      "dog": "cloud",
+      "gags": [
+        "p_carrier",
+        "p_gamepad"
+      ],
+      "room": "studio",
+      "seed": 728098
     }
   ]
 }
