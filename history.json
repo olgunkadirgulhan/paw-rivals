@@ -5877,6 +5877,22 @@
       ],
       "room": "library",
       "seed": 512208
+    },
+    {
+      "id": "PKFwyRXZXu4",
+      "date": "2026-12-07 18:20",
+      "kind": "short",
+      "title": "Cats Do This, Dogs Do That: New Bed & Egg 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "milo",
+      "dog": "maple",
+      "gags": [
+        "bed",
+        "p_egg"
+      ],
+      "room": "kitchen",
+      "seed": 530635
     }
   ]
 }
