@@ -5861,6 +5861,22 @@
         }
       ],
       "kurgu": "room"
+    },
+    {
+      "id": "gE9y9Cn58bQ",
+      "date": "2026-12-07 17:19",
+      "kind": "short",
+      "title": "Cat Owners vs Dog Owners Know This (Box & Glass) 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ziggy",
+      "dog": "ace",
+      "gags": [
+        "box",
+        "cup"
+      ],
+      "room": "library",
+      "seed": 512208
     }
   ]
 }
