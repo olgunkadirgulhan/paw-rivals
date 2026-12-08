@@ -5926,6 +5926,23 @@
       ],
       "room": "living",
       "seed": 781316
+    },
+    {
+      "id": "Z6ajjZHKvyM",
+      "date": "2026-12-08 18:21",
+      "kind": "short",
+      "title": "Bean vs Goldie: Same Problem, Different Pet 😂 (Thunder & Marbles)",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "bean",
+      "dog": "goldie",
+      "gags": [
+        "thunder",
+        "p_marbles",
+        "p_basket"
+      ],
+      "room": "garage",
+      "seed": 707002
     }
   ]
 }
