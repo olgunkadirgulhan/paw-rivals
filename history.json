@@ -5943,6 +5943,22 @@
       ],
       "room": "garage",
       "seed": 707002
+    },
+    {
+      "id": "Cl0zR_hPuyE",
+      "date": "2026-12-08 19:19",
+      "kind": "short",
+      "title": "CAT vs DOG (Glass & Mug) 🐱🐶",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "smokey",
+      "dog": "ace",
+      "gags": [
+        "cup",
+        "p_mug"
+      ],
+      "room": "cafe",
+      "seed": 165369
     }
   ]
 }
