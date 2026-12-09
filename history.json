@@ -6072,6 +6072,23 @@
       ],
       "room": "greenhouse",
       "seed": 986296
+    },
+    {
+      "id": "KQfNeoT0QcQ",
+      "date": "2026-12-09 18:20",
+      "kind": "short",
+      "title": "Ginger the Cat vs Choco the Dog: Laser & Spatula 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ginger",
+      "dog": "choco",
+      "gags": [
+        "laser",
+        "p_spatula",
+        "p_yogamat"
+      ],
+      "room": "diner",
+      "seed": 551657
     }
   ]
 }
