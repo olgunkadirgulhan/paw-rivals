@@ -6055,6 +6055,23 @@
         }
       ],
       "kurgu": "matchups"
+    },
+    {
+      "id": "cdiotJAR6eo",
+      "date": "2026-12-09 17:20",
+      "kind": "short",
+      "title": "Rate the Cat and the Dog 1-10: Birthday Cake & Raincoat ⭐",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ziggy",
+      "dog": "corgi",
+      "gags": [
+        "cake",
+        "p_raincoat",
+        "p_cactus"
+      ],
+      "room": "greenhouse",
+      "seed": 986296
     }
   ]
 }
