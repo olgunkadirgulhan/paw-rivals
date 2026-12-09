@@ -6089,6 +6089,22 @@
       ],
       "room": "diner",
       "seed": 551657
+    },
+    {
+      "id": "utjRvQncpA8",
+      "date": "2026-12-09 19:19",
+      "kind": "short",
+      "title": "Cat Logic vs Dog Logic: Box & Book 🤣",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "sage",
+      "dog": "domino",
+      "gags": [
+        "box",
+        "p_book"
+      ],
+      "room": "hotel",
+      "seed": 116424
     }
   ]
 }
