@@ -5959,6 +5959,102 @@
       ],
       "room": "cafe",
       "seed": 165369
+    },
+    {
+      "id": "VI0qswwX7zQ",
+      "date": "2026-12-09 05:41",
+      "kind": "episode",
+      "title": "Cat vs Dog: WHEN THE DONUTS ARRIVE, WHEN YOU GRAB THE LEASH, WHEN MOVIE NIGHT STARTS & More 🐱🐶 | Paw",
+      "privacy": "public",
+      "items": [
+        [
+          "p_donut"
+        ],
+        [
+          "p_leash"
+        ],
+        [
+          "p_popcorn"
+        ],
+        [
+          "p_duck"
+        ],
+        [
+          "p_book"
+        ],
+        [
+          "p_icecream"
+        ],
+        [
+          "p_trophy"
+        ],
+        [
+          "p_balloon"
+        ],
+        [
+          "p_banana"
+        ],
+        [
+          "p_carrot"
+        ],
+        [
+          "p_brush"
+        ],
+        [
+          "p_backpack"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "bean",
+          "dog": "pepper",
+          "gags": [
+            "p_donut",
+            "p_leash",
+            "p_popcorn"
+          ],
+          "room": "hotel",
+          "seed": 869102
+        },
+        {
+          "format": "catdog",
+          "cat": "mochi",
+          "dog": "ollie",
+          "gags": [
+            "p_duck",
+            "p_book",
+            "p_icecream"
+          ],
+          "room": "office",
+          "seed": 8632
+        },
+        {
+          "format": "catdog",
+          "cat": "milo",
+          "dog": "bandit",
+          "gags": [
+            "p_trophy",
+            "p_balloon",
+            "p_banana"
+          ],
+          "room": "bedroom",
+          "seed": 969828
+        },
+        {
+          "format": "catdog",
+          "cat": "sage",
+          "dog": "cloud",
+          "gags": [
+            "p_carrot",
+            "p_brush",
+            "p_backpack"
+          ],
+          "room": "greenhouse",
+          "seed": 966634
+        }
+      ],
+      "kurgu": "matchups"
     }
   ]
 }
