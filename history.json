@@ -6122,6 +6122,22 @@
       "room": "studio",
       "seed": 743070,
       "part2_of": "zHwOiRoxzXg"
+    },
+    {
+      "id": "KVaKmNXaj6A",
+      "date": "2026-12-10 18:21",
+      "kind": "short",
+      "title": "Ziggy vs Max: Same Problem, Different Pet 😂 (Stocking & Broom)",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ziggy",
+      "dog": "max",
+      "gags": [
+        "p_stocking",
+        "p_broom"
+      ],
+      "room": "kitchen",
+      "seed": 979521
     }
   ]
 }
