@@ -6138,6 +6138,22 @@
       ],
       "room": "kitchen",
       "seed": 979521
+    },
+    {
+      "id": "IqRPPtmVGrY",
+      "date": "2026-12-10 19:20",
+      "kind": "short",
+      "title": "Luna vs Bandit: Who Handled Bath & Hot Dog Better? 🐾",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "luna",
+      "dog": "bandit",
+      "gags": [
+        "bath",
+        "p_hotdog"
+      ],
+      "room": "bedroom",
+      "seed": 453934
     }
   ]
 }
