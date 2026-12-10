@@ -6105,6 +6105,23 @@
       ],
       "room": "hotel",
       "seed": 116424
+    },
+    {
+      "id": "GFH59K8R1Do",
+      "date": "2026-12-10 17:20",
+      "kind": "short",
+      "title": "Part 2: Which Pet Wins? Thunder & Hat 🏆",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "shadow",
+      "dog": "pepper",
+      "gags": [
+        "thunder",
+        "p_hat"
+      ],
+      "room": "studio",
+      "seed": 743070,
+      "part2_of": "zHwOiRoxzXg"
     }
   ]
 }
