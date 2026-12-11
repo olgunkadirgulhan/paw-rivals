@@ -6268,6 +6268,23 @@
       ],
       "room": "library",
       "seed": 263776
+    },
+    {
+      "id": "VwO9m-46BAc",
+      "date": "2026-12-11 18:21",
+      "kind": "short",
+      "title": "POV: Your Cat vs Your Dog (Candy Cane & Plant) 🐾",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ginger",
+      "dog": "max",
+      "gags": [
+        "p_candycane",
+        "p_plant",
+        "p_clipboard"
+      ],
+      "room": "bedroom",
+      "seed": 233246
     }
   ]
 }
