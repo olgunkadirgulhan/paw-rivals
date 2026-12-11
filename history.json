@@ -6154,6 +6154,102 @@
       ],
       "room": "bedroom",
       "seed": 453934
+    },
+    {
+      "id": "_xmoxzfiJRA",
+      "date": "2026-12-11 11:08",
+      "kind": "episode",
+      "title": "Ginger vs Domino: Cat vs Dog Rivalry, 12 Rounds 🐱🐶 | Paw Rivals Ep 20",
+      "privacy": "public",
+      "items": [
+        [
+          "p_santacookies"
+        ],
+        [
+          "p_tape"
+        ],
+        [
+          "p_mango"
+        ],
+        [
+          "p_nails"
+        ],
+        [
+          "p_noodles"
+        ],
+        [
+          "p_mug"
+        ],
+        [
+          "p_candycane"
+        ],
+        [
+          "p_collar"
+        ],
+        [
+          "p_tube"
+        ],
+        [
+          "p_sandwich"
+        ],
+        [
+          "p_taco"
+        ],
+        [
+          "p_napkin"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "ginger",
+          "dog": "domino",
+          "gags": [
+            "p_santacookies",
+            "p_tape",
+            "p_mango"
+          ],
+          "room": "diner",
+          "seed": 515751
+        },
+        {
+          "format": "catdog",
+          "cat": "ginger",
+          "dog": "domino",
+          "gags": [
+            "p_nails",
+            "p_noodles",
+            "p_mug"
+          ],
+          "room": "studio",
+          "seed": 245157
+        },
+        {
+          "format": "catdog",
+          "cat": "ginger",
+          "dog": "domino",
+          "gags": [
+            "p_candycane",
+            "p_collar",
+            "p_tube"
+          ],
+          "room": "library",
+          "seed": 678670
+        },
+        {
+          "format": "catdog",
+          "cat": "ginger",
+          "dog": "domino",
+          "gags": [
+            "p_sandwich",
+            "p_taco",
+            "p_napkin"
+          ],
+          "room": "bedroom",
+          "seed": 568659
+        }
+      ],
+      "kurgu": "rivalry"
     }
   ]
 }
