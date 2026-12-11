@@ -6285,6 +6285,24 @@
       ],
       "room": "bedroom",
       "seed": 233246
+    },
+    {
+      "id": "bGQq6wAY9Bc",
+      "date": "2026-12-11 19:19",
+      "kind": "short",
+      "title": "Part 2: Cat Logic vs Dog Logic: Bath & Present 🤣",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ziggy",
+      "dog": "maple",
+      "gags": [
+        "bath",
+        "p_present",
+        "p_ornament"
+      ],
+      "room": "hotel",
+      "seed": 858865,
+      "part2_of": "jOmqIzsoDq0"
     }
   ]
 }
