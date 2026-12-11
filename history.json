@@ -6250,6 +6250,24 @@
         }
       ],
       "kurgu": "rivalry"
+    },
+    {
+      "id": "jQfH5kbCXCI",
+      "date": "2026-12-11 17:21",
+      "kind": "short",
+      "title": "Cat vs Dog Reaction: Fireworks & Cushion 😳",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "shadow",
+      "dog": "maple",
+      "gags": [
+        "p_fireworks",
+        "p_cushion",
+        "p_sunflower",
+        "squeaky"
+      ],
+      "room": "library",
+      "seed": 263776
     }
   ]
 }
