@@ -6319,6 +6319,23 @@
       ],
       "room": "office",
       "seed": 77680
+    },
+    {
+      "id": "KUkhFu_6QyQ",
+      "date": "2026-12-12 18:21",
+      "kind": "short",
+      "title": "Cat vs Dog Reaction: Fireworks & Pillow 😳",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "cocoa",
+      "dog": "teddy",
+      "gags": [
+        "p_fireworks",
+        "p_pillow",
+        "p_toaster"
+      ],
+      "room": "greenhouse",
+      "seed": 565678
     }
   ]
 }
