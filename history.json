@@ -6336,6 +6336,22 @@
       ],
       "room": "greenhouse",
       "seed": 565678
+    },
+    {
+      "id": "JlGD0MdKYyM",
+      "date": "2026-12-12 19:19",
+      "kind": "short",
+      "title": "Cat Logic vs Dog Logic: Thunder & Bucket 🤣",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "storm",
+      "dog": "ace",
+      "gags": [
+        "thunder",
+        "p_bucket"
+      ],
+      "room": "library",
+      "seed": 125285
     }
   ]
 }
