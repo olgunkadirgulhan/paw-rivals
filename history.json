@@ -6303,6 +6303,22 @@
       "room": "hotel",
       "seed": 858865,
       "part2_of": "jOmqIzsoDq0"
+    },
+    {
+      "id": "GJepIFLily8",
+      "date": "2026-12-12 14:19",
+      "kind": "short",
+      "title": "Team Cat or Team Dog? Birthday Cake & Noodles 🤔",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "oreo",
+      "dog": "bandit",
+      "gags": [
+        "cake",
+        "p_noodles"
+      ],
+      "room": "office",
+      "seed": 77680
     }
   ]
 }
