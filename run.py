@@ -22,11 +22,11 @@ TITLES = {
                'Cat Owners vs Dog Owners Know This ({g}) 😂', 'Which Pet Wins? {g} 🏆', 'Cat vs Dog Reaction: {g} 😳',
                'POV: Your Cat vs Your Dog ({g}) 🐾', 'Same Situation, Cat vs Dog: {g} 😂',
                # 2026-11-05: karakter adlı başlıklar (Bloop'ta 'Nova: Normal vs Psycho' 37K) → isimler öne
-               '{cat} the Cat vs {dog} the Dog: {g} 😂', '{cat} vs {dog}: Who Handled {g} Better? 🐾',
+               '{cat} the Cat vs {dog} the Dog: {g} 😂',
                'Team {cat} or Team {dog}? {g} 🤔',
                # 2026-11-30 yeni başlık formatları (kendi izlenmesine göre otomatik ağırlık alır)
-               'Cat vs Dog: Who Handled {g} Better? 🏆', 'Cats Do This, Dogs Do That: {g} 😂', 'Rate the Cat and the Dog 1-10: {g} ⭐',
-               '{cat} vs {dog}: Same Problem, Different Pet 😂 ({g})'],
+               # 2026-12-12: 'Rate 1-10' (medyan 428), 'Who Handled' (1.6K), 'Same Problem' (169) çıkarıldı
+               'Cats Do This, Dogs Do That: {g} 😂'],
 }
 TAGS = {'catdog': 'catvsdog'}
 
@@ -148,7 +148,8 @@ def hero_pool(pool, gperf, recent):
     # (süpürge ~20K, lazer/bardak/yatak/kapı zili 8-13K). Yılbaşı aramaları Aralık'ta zirve → 10 Aralık'a kadar
     # yılbaşı/kış şakaları açılışa (başlığa) girmez, videonun içinde kalır.
     holiday = {'p_' + r[0] for r in getattr(paws, 'PROWS5', [])} | {'p_snowglobe', 'p_snow', 'p_snowball'}
-    if datetime.now(timezone.utc).strftime('%m-%d') < '12-10' and datetime.now(timezone.utc).month >= 11:
+    # 2026-12-12: Aralık yılbaşı açılışları da zayıf (Bloop Christmas başlıkları medyan 402) → Kasım-Aralık boyunca dışarıda
+    if datetime.now(timezone.utc).month >= 11:
         proven -= holiday
         return [k for k in pool if (k in proven or (k in paws.CLASSIC_NEW and k not in holiday)) and k not in recent]
     return [k for k in pool if (k in proven or k in paws.CLASSIC_NEW) and k not in recent]
@@ -199,7 +200,8 @@ def pick_plan(hist, rnd, perf=({}, {})):
         n = rnd.choices([2, 3, 4], weights=[5, 4, 1])[0]   # 21-29 sn videolar 37 sn'liklerden açıkça iyi
         left, gags = list(pool), []
         if heroes:
-            hw = [gw.get(k, 1.0) * (1.0 if k in HEROES else 0.6) for k in heroes]
+            # 2026-12-12: son 30 günde 'Thunder' başlıkları medyan 10.8K, kanal 3.2K → gök gürültüsü kahraman 2x
+            hw = [gw.get(k, 1.0) * (1.0 if k in HEROES else 0.6) * (2.0 if k == 'thunder' else 1.0) for k in heroes]
             gags.append(rnd.choices(heroes, weights=hw)[0]); left.remove(gags[0])
         while len(gags) < n:                         # ağırlıklı, tekrarsız seçim
             g = rnd.choices(left, weights=[gw[k] for k in left])[0]
