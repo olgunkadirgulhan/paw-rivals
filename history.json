@@ -6370,6 +6370,23 @@
       "room": "studio",
       "seed": 125756,
       "part2_of": "QLbjYZm1P8g"
+    },
+    {
+      "id": "l2Bnd5HmugA",
+      "date": "2026-12-13 18:19",
+      "kind": "short",
+      "title": "Part 2: Nala the Cat vs Cloud the Dog: Thunder & Pickle Jar 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "peanut",
+      "dog": "maple",
+      "gags": [
+        "thunder",
+        "p_picklejar"
+      ],
+      "room": "bedroom",
+      "seed": 309362,
+      "part2_of": "wmXfo_mZGtY"
     }
   ]
 }
