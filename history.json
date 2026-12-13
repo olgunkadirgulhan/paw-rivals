@@ -6352,6 +6352,24 @@
       ],
       "room": "library",
       "seed": 125285
+    },
+    {
+      "id": "2iu77dPqCqY",
+      "date": "2026-12-13 14:20",
+      "kind": "short",
+      "title": "Part 2: Mochi vs Koda: Who Handled Thunder & Sunflower Better? 🐾",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "mochi",
+      "dog": "nugget",
+      "gags": [
+        "thunder",
+        "p_sunflower",
+        "vacuum"
+      ],
+      "room": "studio",
+      "seed": 125756,
+      "part2_of": "QLbjYZm1P8g"
     }
   ]
 }
