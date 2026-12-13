@@ -6387,6 +6387,23 @@
       "room": "bedroom",
       "seed": 309362,
       "part2_of": "wmXfo_mZGtY"
+    },
+    {
+      "id": "bM5oY5q8eAQ",
+      "date": "2026-12-13 19:21",
+      "kind": "short",
+      "title": "How Cats vs Dogs React to Laser & Calculator 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "shadow",
+      "dog": "shiba",
+      "gags": [
+        "laser",
+        "p_calculator",
+        "p_paintbrush"
+      ],
+      "room": "bathroom",
+      "seed": 153334
     }
   ]
 }
