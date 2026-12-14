@@ -6500,6 +6500,23 @@
         }
       ],
       "kurgu": "tournament"
+    },
+    {
+      "id": "KjpHEoJMK6M",
+      "date": "2026-12-14 14:21",
+      "kind": "short",
+      "title": "Pumpkin the Cat vs Pepper the Dog: Dinner & Soccer Ball 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "pumpkin",
+      "dog": "pepper",
+      "gags": [
+        "food",
+        "p_soccer",
+        "p_trashcan"
+      ],
+      "room": "living",
+      "seed": 977335
     }
   ]
 }
