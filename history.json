@@ -6404,6 +6404,102 @@
       ],
       "room": "bathroom",
       "seed": 153334
+    },
+    {
+      "id": "nvLE-MYXpyc",
+      "date": "2026-12-14 09:40",
+      "kind": "episode",
+      "title": "Cat vs Dog Tournament: Quarterfinals to the Final 🏆 | Paw Rivals Ep 21",
+      "privacy": "public",
+      "items": [
+        [
+          "p_candle"
+        ],
+        [
+          "p_shoe"
+        ],
+        [
+          "p_bone"
+        ],
+        [
+          "p_apple"
+        ],
+        [
+          "p_calendar"
+        ],
+        [
+          "p_purse"
+        ],
+        [
+          "p_tennis"
+        ],
+        [
+          "p_watermelon"
+        ],
+        [
+          "p_pumpkin2"
+        ],
+        [
+          "p_yoyo"
+        ],
+        [
+          "p_magnet"
+        ],
+        [
+          "ball"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "bean",
+          "dog": "husky",
+          "gags": [
+            "p_candle",
+            "p_shoe",
+            "p_bone"
+          ],
+          "room": "kitchen",
+          "seed": 988437
+        },
+        {
+          "format": "catdog",
+          "cat": "peanut",
+          "dog": "nugget",
+          "gags": [
+            "p_apple",
+            "p_calendar",
+            "p_purse"
+          ],
+          "room": "bathroom",
+          "seed": 487873
+        },
+        {
+          "format": "catdog",
+          "cat": "oreo",
+          "dog": "domino",
+          "gags": [
+            "p_tennis",
+            "p_watermelon",
+            "p_pumpkin2"
+          ],
+          "room": "office",
+          "seed": 419556
+        },
+        {
+          "format": "catdog",
+          "cat": "biscotti",
+          "dog": "bruno",
+          "gags": [
+            "p_yoyo",
+            "p_magnet",
+            "ball"
+          ],
+          "room": "diner",
+          "seed": 309732
+        }
+      ],
+      "kurgu": "tournament"
     }
   ]
 }
