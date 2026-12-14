@@ -6517,6 +6517,23 @@
       ],
       "room": "living",
       "seed": 977335
+    },
+    {
+      "id": "Zx2XNoJ_dUs",
+      "date": "2026-12-14 18:20",
+      "kind": "short",
+      "title": "Cats Do This, Dogs Do That: Vet Visit & Toaster 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "biscotti",
+      "dog": "ace",
+      "gags": [
+        "p_vet",
+        "p_toaster",
+        "p_purse"
+      ],
+      "room": "garage",
+      "seed": 366979
     }
   ]
 }
