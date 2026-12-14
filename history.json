@@ -6534,6 +6534,23 @@
       ],
       "room": "garage",
       "seed": 366979
+    },
+    {
+      "id": "jpPmh_V1p20",
+      "date": "2026-12-14 19:20",
+      "kind": "short",
+      "title": "Part 2: Vacuum & Teddy: Cat vs Dog 🐶🐱",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "bean",
+      "dog": "bruno",
+      "gags": [
+        "vacuum",
+        "p_teddy"
+      ],
+      "room": "diner",
+      "seed": 213965,
+      "part2_of": "aS85MhtVJbs"
     }
   ]
 }
