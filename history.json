@@ -6585,6 +6585,22 @@
       ],
       "room": "bedroom",
       "seed": 724931
+    },
+    {
+      "id": "vg5hJ5egSuE",
+      "date": "2026-12-15 19:21",
+      "kind": "short",
+      "title": "Cat vs Dog Reaction: Mirror & Shopping Bag 😳",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "mochi",
+      "dog": "domino",
+      "gags": [
+        "mirror",
+        "p_bag"
+      ],
+      "room": "studio",
+      "seed": 498633
     }
   ]
 }
