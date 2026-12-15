@@ -6551,6 +6551,22 @@
       "room": "diner",
       "seed": 213965,
       "part2_of": "aS85MhtVJbs"
+    },
+    {
+      "id": "TdfBrBtIK6w",
+      "date": "2026-12-15 14:19",
+      "kind": "short",
+      "title": "Cats Do This, Dogs Do That: Cucumber & Map 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "cocoa",
+      "dog": "bandit",
+      "gags": [
+        "cucumber",
+        "p_map"
+      ],
+      "room": "greenhouse",
+      "seed": 214274
     }
   ]
 }
