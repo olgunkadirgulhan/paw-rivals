@@ -6567,6 +6567,24 @@
       ],
       "room": "greenhouse",
       "seed": 214274
+    },
+    {
+      "id": "tvNPhBFzzd0",
+      "date": "2026-12-15 18:21",
+      "kind": "short",
+      "title": "Which Pet Wins? Goldfish & Ice Cream 🏆",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "milo",
+      "dog": "maple",
+      "gags": [
+        "fish",
+        "p_icecream",
+        "p_hose",
+        "p_stickers"
+      ],
+      "room": "bedroom",
+      "seed": 724931
     }
   ]
 }
