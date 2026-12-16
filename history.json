@@ -6697,6 +6697,22 @@
         }
       ],
       "kurgu": "day"
+    },
+    {
+      "id": "dbKVgGQuUXk",
+      "date": "2026-12-16 14:19",
+      "kind": "short",
+      "title": "Cat Owners vs Dog Owners Know This (Doorbell & Mango) 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "milo",
+      "dog": "husky",
+      "gags": [
+        "doorbell",
+        "p_mango"
+      ],
+      "room": "hotel",
+      "seed": 683657
     }
   ]
 }
