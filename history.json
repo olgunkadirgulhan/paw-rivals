@@ -6730,6 +6730,24 @@
       ],
       "room": "greenhouse",
       "seed": 755172
+    },
+    {
+      "id": "ms8jG_wK4jE",
+      "date": "2026-12-16 19:20",
+      "kind": "short",
+      "title": "They Only Got ONE Bed 😼🐶 | One Bed Ep 1",
+      "privacy": "public",
+      "cat": "mochi",
+      "dog": "husky",
+      "format": "catdog",
+      "gags": [
+        "bed",
+        "box"
+      ],
+      "room": "living",
+      "seed": 443552,
+      "series": "onebed",
+      "ep": 1
     }
   ]
 }
