@@ -6713,6 +6713,23 @@
       ],
       "room": "hotel",
       "seed": 683657
+    },
+    {
+      "id": "WneU9mcHtj0",
+      "date": "2026-12-16 18:21",
+      "kind": "short",
+      "title": "Cat vs Dog Reaction: Thunder & Egg 😳",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "cocoa",
+      "dog": "bandit",
+      "gags": [
+        "thunder",
+        "p_egg",
+        "p_boot"
+      ],
+      "room": "greenhouse",
+      "seed": 755172
     }
   ]
 }
