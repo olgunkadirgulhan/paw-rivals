@@ -6601,6 +6601,102 @@
       ],
       "room": "studio",
       "seed": 498633
+    },
+    {
+      "id": "j-vGvK-p9dM",
+      "date": "2026-12-16 09:41",
+      "kind": "episode",
+      "title": "A Day With a Cat and a Dog: Morning to Night 🐱🐶 | Paw Rivals Ep 22",
+      "privacy": "public",
+      "items": [
+        [
+          "p_scratcher"
+        ],
+        [
+          "p_skateboard"
+        ],
+        [
+          "p_drum"
+        ],
+        [
+          "p_wallet"
+        ],
+        [
+          "p_tablet"
+        ],
+        [
+          "p_xylophone"
+        ],
+        [
+          "p_cards"
+        ],
+        [
+          "p_hanger"
+        ],
+        [
+          "yarn"
+        ],
+        [
+          "p_feather"
+        ],
+        [
+          "p_necktie"
+        ],
+        [
+          "p_stapler"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "sage",
+          "dog": "teddy",
+          "gags": [
+            "p_scratcher",
+            "p_skateboard",
+            "p_drum"
+          ],
+          "room": "garage",
+          "seed": 255625
+        },
+        {
+          "format": "catdog",
+          "cat": "peanut",
+          "dog": "nugget",
+          "gags": [
+            "p_wallet",
+            "p_tablet",
+            "p_xylophone"
+          ],
+          "room": "library",
+          "seed": 32382
+        },
+        {
+          "format": "catdog",
+          "cat": "ziggy",
+          "dog": "goldie",
+          "gags": [
+            "p_cards",
+            "p_hanger",
+            "yarn"
+          ],
+          "room": "living",
+          "seed": 273565
+        },
+        {
+          "format": "catdog",
+          "cat": "patches",
+          "dog": "biscuit",
+          "gags": [
+            "p_feather",
+            "p_necktie",
+            "p_stapler"
+          ],
+          "room": "cafe",
+          "seed": 424242
+        }
+      ],
+      "kurgu": "day"
     }
   ]
 }
