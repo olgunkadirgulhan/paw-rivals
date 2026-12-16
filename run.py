@@ -12,6 +12,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import paws  # noqa: E402
+import series  # noqa: E402
 
 HISTORY = HERE / 'history.json'
 PLAYLISTS = HERE / 'playlists.json'
@@ -296,9 +297,17 @@ def main():
     perf = performance(hist)
     if perf[0]:
         print('format ortalama izlenme:', {k: round(v) for k, v in perf[0].items()}, flush=True)
-    plan = pick_plan(hist, rnd, perf)
-    p2 = part2(hist, rnd, plan)
-    title, desc, tags = metadata(plan, hist, rnd)
+    # 2026-12-16 dizi testi: yarısı dizi bölümü, yarısı eski format (series.py)
+    nxt = series.due(hist, datetime.now(timezone.utc))
+    if '--series' in sys.argv:   # örnek: --series onebed:1 (yalnız --no-upload ile)
+        sid, ep = sys.argv[sys.argv.index('--series') + 1].split(':'); nxt = (series.get(sid), int(ep)); no_upload = True
+    if nxt:
+        plan, p2 = series.make_plan(*nxt, rnd), None
+        title, desc, tags = series.metadata(plan, hist)
+    else:
+        plan = pick_plan(hist, rnd, perf)
+        p2 = part2(hist, rnd, plan)
+        title, desc, tags = metadata(plan, hist, rnd)
     if p2:
         title = p2
     vid_key = datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%S')
@@ -316,7 +325,12 @@ def main():
     vid = upload.upload(mp4, title, desc, tags, privacy, category='15')
     print(f'yüklendi: https://youtube.com/shorts/{vid} ({privacy})')
     pl = json.loads(PLAYLISTS.read_text()) if PLAYLISTS.exists() else {}
-    if plan['format'] in pl:
+    if nxt:
+        try:
+            upload.add_to_playlist(series.playlist(nxt[0], pl, upload), vid)
+        except Exception as e: print('dizi playlist:', e)
+        PLAYLISTS.write_text(json.dumps(pl, indent=2, ensure_ascii=False) + '\n')
+    elif plan['format'] in pl:
         try: upload.add_to_playlist(pl[plan['format']], vid)
         except Exception as e: print('playlist:', e)
     hist['videos'].append(dict(id=vid, date=datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M'), kind='short',

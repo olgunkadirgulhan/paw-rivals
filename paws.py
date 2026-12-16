@@ -79,9 +79,15 @@ FORMATS = {
 PLAN = {}
 
 
+SER = None   # (dizi, bölüm) ya da None
+
+
 def configure(plan):
-    global PLAN
+    global PLAN, SER, INTRO
+    import series
     PLAN = plan
+    SER = series.episode(plan)
+    INTRO = 2.0 if SER else 1.4   # dizide açılış cümlesi okunsun
 
 
 def pet_def(sp):
@@ -2382,11 +2388,14 @@ def render_frame(i):
     frame = Image.new('RGB', (W, H), PAW_BAR)   # 2026-10-13: Bloop'tan ayrı kimlik (sıcak kakao zemin)
     if T < INTRO:
         title = f'{A} VS {B}'; tstart = 0.0; g = gags[0]
+        if SER: title = f"{SER[0]['name'].upper()} - EP {PLAN['ep']}"
         for sp, y in ((top_sp, TOP), (bot_sp, TOP + PH)):
             img = bg(g['wall'], sp); g['fn'](img, sp, -1, T); frame.paste(finish_panel(img, 0, T, False), (0, y))
     elif T < INTRO + GAG * len(gags):
         k = int((T - INTRO) // GAG); gl = T - INTRO - k * GAG; g = gags[k]
         title = g['title']; tstart = INTRO + k * GAG
+        if SER:   # hikâye cümlesi: önce üst panel, sonra alt panel
+            title = SER[1]['beats'][k][gl >= NDUR]; tstart += NDUR * (gl >= NDUR)
         SPEAKER[0] = top_sp if gl < NDUR else None
         img = bg(g['wall'], top_sp); sn = g['fn'](img, top_sp, min(gl, NDUR), T)
         frame.paste(finish_panel(img, sn if gl < NDUR else 0, T, gl >= NDUR), (0, TOP))
@@ -2396,11 +2405,12 @@ def render_frame(i):
         frame.paste(finish_panel(img, sp_, T, gl < NDUR), (0, TOP + PH))
     else:
         title = Q; tstart = INTRO + GAG * len(gags)
+        if SER: title = f"SUBSCRIBE FOR EP {PLAN['ep'] + 1}" if PLAN['ep'] < len(SER[0]['eps']) else 'THE END?'
         frame.paste(finish_panel(outro_panel(top_sp, T), 0, T, False), (0, TOP))
         frame.paste(finish_panel(outro_panel(bot_sp, T), 0, T, False), (0, TOP + PH))
     d = ImageDraw.Draw(frame)
     put_text_px(frame, title, W // 2, TOP // 2 + 4, 70, (255, 255, 255), scale=back(seg(T, tstart, tstart + 0.25)), max_w=1030)
-    for y0, txt, c in ((TOP, f'1. {A}', (240, 140, 50)), (TOP + PH, f'2. {B}', (70, 140, 230))):
+    for y0, txt, c in ((TOP, (SER[0]['labels'][0] if SER else f'1. {A}'), (240, 140, 50)), (TOP + PH, (SER[0]['labels'][1] if SER else f'2. {B}'), (70, 140, 230))):
         spr = text_spr(txt, 44, (255, 255, 255))
         d.rounded_rectangle([22, y0 + 22, 22 + spr.width + 44, y0 + 22 + spr.height + 20], radius=(spr.height + 20) // 2, fill=c, outline=(255, 255, 255), width=4)
         frame.paste(spr, (44, y0 + 32), spr)
@@ -2408,12 +2418,12 @@ def render_frame(i):
     paw_vs(d, W // 2, TOP + PH)                    # VS yerine pati izi
     put_text_px(frame, 'VS', W // 2, TOP + PH + 14, 44, (255, 255, 255))
     if T < INTRO:
-        put_text_px(frame, A, W // 2, TOP + 300, 150, (255, 170, 80), scale=back(seg(T, 0.0, 0.25)), rot=-5, max_w=1000)
-        put_text_px(frame, B, W // 2, TOP + PH + 300, 150, (120, 180, 255), scale=back(seg(T, 0.45, 0.7)), rot=5, max_w=1000)
+        put_text_px(frame, SER[1]['hook'][0] if SER else A, W // 2, TOP + 300, 150, (255, 170, 80), scale=back(seg(T, 0.0, 0.25)), rot=-5, max_w=1000)
+        put_text_px(frame, SER[1]['hook'][1] if SER else B, W // 2, TOP + PH + 300, 150, (120, 180, 255), scale=back(seg(T, 0.45, 0.7)), rot=5, max_w=1000)
     elif T >= INTRO + GAG * len(gags):
         tt = T - (INTRO + GAG * len(gags)); s = back(seg(tt, 0.1, 0.4)) * (1 + 0.05 * math.sin(tt * 8))
-        put_text_px(frame, 'COMMENT', W // 2, TOP + PH - 180, 110, (255, 230, 60), scale=s, rot=-4)
-        put_text_px(frame, '1 OR 2!', W // 2, TOP + PH + 170, 130, (255, 255, 255), scale=s, rot=4)
+        put_text_px(frame, SER[1]['cliff'][0] if SER else 'COMMENT', W // 2, TOP + PH - 180, 110, (255, 230, 60), scale=s, rot=-4, max_w=940)
+        put_text_px(frame, SER[1]['cliff'][1] if SER else '1 OR 2!', W // 2, TOP + PH + 170, 130, (255, 255, 255), scale=s, rot=4, max_w=940)
     return frame
 
 
