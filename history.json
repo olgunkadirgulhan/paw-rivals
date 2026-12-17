@@ -6748,6 +6748,23 @@
       "seed": 443552,
       "series": "onebed",
       "ep": 1
+    },
+    {
+      "id": "xL-7sfcLG2c",
+      "date": "2026-12-17 14:20",
+      "kind": "short",
+      "title": "Cats vs Dogs: Bath & Lemon Edition 😹",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "luna",
+      "dog": "pepper",
+      "gags": [
+        "bath",
+        "p_lemon",
+        "p_wrapping"
+      ],
+      "room": "library",
+      "seed": 729920
     }
   ]
 }
