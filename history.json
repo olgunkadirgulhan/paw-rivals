@@ -6765,6 +6765,24 @@
       ],
       "room": "library",
       "seed": 729920
+    },
+    {
+      "id": "a0NFpqn8s90",
+      "date": "2026-12-17 18:20",
+      "kind": "short",
+      "title": "Who Broke the Bed? 😱 | One Bed Ep 2",
+      "privacy": "public",
+      "cat": "mochi",
+      "dog": "husky",
+      "format": "catdog",
+      "gags": [
+        "doorbell",
+        "cup"
+      ],
+      "room": "living",
+      "seed": 292188,
+      "series": "onebed",
+      "ep": 2
     }
   ]
 }
