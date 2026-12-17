@@ -6783,6 +6783,23 @@
       "seed": 292188,
       "series": "onebed",
       "ep": 2
+    },
+    {
+      "id": "et5nqAOHKpQ",
+      "date": "2026-12-17 19:21",
+      "kind": "short",
+      "title": "Which Pet Wins? Dinner & Feather 🏆",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "tux",
+      "dog": "shiba",
+      "gags": [
+        "food",
+        "p_feather",
+        "p_cheese"
+      ],
+      "room": "cafe",
+      "seed": 85244
     }
   ]
 }
