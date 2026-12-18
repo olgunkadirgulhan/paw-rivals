@@ -6914,6 +6914,23 @@
       "seed": 569228,
       "series": "onebed",
       "ep": 3
+    },
+    {
+      "id": "ZvRMRXyhjxo",
+      "date": "2026-12-18 18:20",
+      "kind": "short",
+      "title": "Team Smokey or Team Maple? Thunder & Donut 🤔",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "smokey",
+      "dog": "maple",
+      "gags": [
+        "thunder",
+        "p_donut",
+        "p_hose"
+      ],
+      "room": "diner",
+      "seed": 443221
     }
   ]
 }
