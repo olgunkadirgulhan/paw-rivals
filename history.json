@@ -6931,6 +6931,24 @@
       ],
       "room": "diner",
       "seed": 443221
+    },
+    {
+      "id": "_WnX1AlU-rA",
+      "date": "2026-12-18 19:20",
+      "kind": "short",
+      "title": "The Cat's Payback Backfires 🛁 | One Bed Ep 4",
+      "privacy": "public",
+      "cat": "mochi",
+      "dog": "husky",
+      "format": "catdog",
+      "gags": [
+        "bath",
+        "vacuum"
+      ],
+      "room": "living",
+      "seed": 807449,
+      "series": "onebed",
+      "ep": 4
     }
   ]
 }
