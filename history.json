@@ -6800,6 +6800,102 @@
       ],
       "room": "cafe",
       "seed": 85244
+    },
+    {
+      "id": "7zmkqv0QCrg",
+      "date": "2026-12-18 00:40",
+      "kind": "episode",
+      "title": "Top 4 Cat vs Dog Chaos Moments, Ranked 🏆 | Paw Rivals Ep 23",
+      "privacy": "public",
+      "items": [
+        [
+          "p_sandcastle"
+        ],
+        [
+          "p_snowball"
+        ],
+        [
+          "p_bell"
+        ],
+        [
+          "p_sandal"
+        ],
+        [
+          "p_phone2"
+        ],
+        [
+          "p_speaker"
+        ],
+        [
+          "p_fishbowl"
+        ],
+        [
+          "p_bottle"
+        ],
+        [
+          "p_blender"
+        ],
+        [
+          "p_glove"
+        ],
+        [
+          "p_homework"
+        ],
+        [
+          "p_tent"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "ziggy",
+          "dog": "bandit",
+          "gags": [
+            "p_sandcastle",
+            "p_snowball",
+            "p_bell"
+          ],
+          "room": "garage",
+          "seed": 989836
+        },
+        {
+          "format": "catdog",
+          "cat": "mochi",
+          "dog": "shiba",
+          "gags": [
+            "p_sandal",
+            "p_phone2",
+            "p_speaker"
+          ],
+          "room": "office",
+          "seed": 793563
+        },
+        {
+          "format": "catdog",
+          "cat": "sage",
+          "dog": "bruno",
+          "gags": [
+            "p_fishbowl",
+            "p_bottle",
+            "p_blender"
+          ],
+          "room": "library",
+          "seed": 51042
+        },
+        {
+          "format": "catdog",
+          "cat": "ginger",
+          "dog": "maple",
+          "gags": [
+            "p_glove",
+            "p_homework",
+            "p_tent"
+          ],
+          "room": "studio",
+          "seed": 646734
+        }
+      ],
+      "kurgu": "ranked"
     }
   ]
 }
