@@ -6896,6 +6896,24 @@
         }
       ],
       "kurgu": "ranked"
+    },
+    {
+      "id": "BgeGb-6PPmY",
+      "date": "2026-12-18 14:20",
+      "kind": "short",
+      "title": "The Dog's Revenge Plan 🥒 | One Bed Ep 3",
+      "privacy": "public",
+      "cat": "mochi",
+      "dog": "husky",
+      "format": "catdog",
+      "gags": [
+        "cucumber",
+        "laser"
+      ],
+      "room": "living",
+      "seed": 569228,
+      "series": "onebed",
+      "ep": 3
     }
   ]
 }
