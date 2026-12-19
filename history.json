@@ -6965,6 +6965,24 @@
       ],
       "room": "office",
       "seed": 631121
+    },
+    {
+      "id": "8LYhPngBbuU",
+      "date": "2026-12-19 17:56",
+      "kind": "short",
+      "title": "The Night of the Thunder ⛈️ | One Bed Ep 5",
+      "privacy": "public",
+      "cat": "mochi",
+      "dog": "husky",
+      "format": "catdog",
+      "gags": [
+        "thunder",
+        "mirror"
+      ],
+      "room": "living",
+      "seed": 310162,
+      "series": "onebed",
+      "ep": 5
     }
   ]
 }
