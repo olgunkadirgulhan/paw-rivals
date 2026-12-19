@@ -6949,6 +6949,22 @@
       "seed": 807449,
       "series": "onebed",
       "ep": 4
+    },
+    {
+      "id": "kU_yFMoeuFk",
+      "date": "2026-12-19 14:19",
+      "kind": "short",
+      "title": "Cat vs Dog Reaction: Box & Glitter 😳",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "shadow",
+      "dog": "cloud",
+      "gags": [
+        "box",
+        "p_glitter"
+      ],
+      "room": "office",
+      "seed": 631121
     }
   ]
 }
