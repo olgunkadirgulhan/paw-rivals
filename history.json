@@ -6983,6 +6983,23 @@
       "seed": 310162,
       "series": "onebed",
       "ep": 5
+    },
+    {
+      "id": "habJ85OSRGI",
+      "date": "2026-12-19 19:19",
+      "kind": "short",
+      "title": "Part 2: Cat Owners vs Dog Owners Know This (Goldfish & Toy Tent) 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "biscotti",
+      "dog": "shiba",
+      "gags": [
+        "fish",
+        "p_tent"
+      ],
+      "room": "bedroom",
+      "seed": 414608,
+      "part2_of": "aclxLewlxWI"
     }
   ]
 }
