@@ -7018,6 +7018,23 @@
       "seed": 768480,
       "series": "onebed",
       "ep": 6
+    },
+    {
+      "id": "jMuWjJZ56wM",
+      "date": "2026-12-20 17:58",
+      "kind": "short",
+      "title": "Which Pet Wins? Birthday Cake & Tiny Pine Tree 🏆",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "tux",
+      "dog": "teddy",
+      "gags": [
+        "cake",
+        "p_pinetree",
+        "p_headphones"
+      ],
+      "room": "bathroom",
+      "seed": 714647
     }
   ]
 }
