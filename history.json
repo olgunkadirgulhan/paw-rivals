@@ -7000,6 +7000,24 @@
       "room": "bedroom",
       "seed": 414608,
       "part2_of": "aclxLewlxWI"
+    },
+    {
+      "id": "RFwIYDyNE6w",
+      "date": "2026-12-20 14:19",
+      "kind": "short",
+      "title": "Cat and Dog Try to Be Friends 🤝 | One Bed Ep 6",
+      "privacy": "public",
+      "cat": "mochi",
+      "dog": "husky",
+      "format": "catdog",
+      "gags": [
+        "food",
+        "treat"
+      ],
+      "room": "living",
+      "seed": 768480,
+      "series": "onebed",
+      "ep": 6
     }
   ]
 }
