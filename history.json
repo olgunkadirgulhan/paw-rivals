@@ -7035,6 +7035,24 @@
       ],
       "room": "bathroom",
       "seed": 714647
+    },
+    {
+      "id": "TBRdG9KvWdQ",
+      "date": "2026-12-20 19:20",
+      "kind": "short",
+      "title": "They Finally Got a New Bed 🛏️ | One Bed Ep 7",
+      "privacy": "public",
+      "cat": "mochi",
+      "dog": "husky",
+      "format": "catdog",
+      "gags": [
+        "cake",
+        "bed"
+      ],
+      "room": "living",
+      "seed": 68412,
+      "series": "onebed",
+      "ep": 7
     }
   ]
 }
