@@ -7183,6 +7183,23 @@
       "seed": 575270,
       "series": "treats",
       "ep": 1
+    },
+    {
+      "id": "FWq7lqTxcxw",
+      "date": "2026-12-21 19:19",
+      "kind": "short",
+      "title": "Part 2: POV: Your Cat vs Your Dog (Vet Visit & Raincoat) 🐾",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "shadow",
+      "dog": "max",
+      "gags": [
+        "p_vet",
+        "p_raincoat"
+      ],
+      "room": "library",
+      "seed": 379719,
+      "part2_of": "dQf0Pagr3SY"
     }
   ]
 }
