@@ -7149,6 +7149,22 @@
         }
       ],
       "kurgu": "room"
+    },
+    {
+      "id": "UT19mUYBeP8",
+      "date": "2026-12-21 14:20",
+      "kind": "short",
+      "title": "Cat Owners vs Dog Owners Know This (Laser & Wrapping Paper) 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ginger",
+      "dog": "bandit",
+      "gags": [
+        "laser",
+        "p_wrapping"
+      ],
+      "room": "hotel",
+      "seed": 126842
     }
   ]
 }
