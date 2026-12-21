@@ -7053,6 +7053,102 @@
       "seed": 68412,
       "series": "onebed",
       "ep": 7
+    },
+    {
+      "id": "C5uycHhP3q8",
+      "date": "2026-12-21 00:32",
+      "kind": "episode",
+      "title": "Library Chaos: Cats vs Dogs, 12 Situations 😂 | Paw Rivals Ep 24",
+      "privacy": "public",
+      "items": [
+        [
+          "p_vet"
+        ],
+        [
+          "p_racket"
+        ],
+        [
+          "p_tissuebox"
+        ],
+        [
+          "p_carrier"
+        ],
+        [
+          "p_broom"
+        ],
+        [
+          "p_stocking"
+        ],
+        [
+          "p_corn"
+        ],
+        [
+          "p_dumbbell"
+        ],
+        [
+          "p_milk"
+        ],
+        [
+          "p_basketball"
+        ],
+        [
+          "p_lunchbox"
+        ],
+        [
+          "p_marker"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "nala",
+          "dog": "beagle",
+          "gags": [
+            "p_vet",
+            "p_racket",
+            "p_tissuebox"
+          ],
+          "room": "library",
+          "seed": 606578
+        },
+        {
+          "format": "catdog",
+          "cat": "milo",
+          "dog": "bandit",
+          "gags": [
+            "p_carrier",
+            "p_broom",
+            "p_stocking"
+          ],
+          "room": "library",
+          "seed": 427120
+        },
+        {
+          "format": "catdog",
+          "cat": "tux",
+          "dog": "nugget",
+          "gags": [
+            "p_corn",
+            "p_dumbbell",
+            "p_milk"
+          ],
+          "room": "library",
+          "seed": 436428
+        },
+        {
+          "format": "catdog",
+          "cat": "pumpkin",
+          "dog": "shiba",
+          "gags": [
+            "p_basketball",
+            "p_lunchbox",
+            "p_marker"
+          ],
+          "room": "library",
+          "seed": 559542
+        }
+      ],
+      "kurgu": "room"
     }
   ]
 }
