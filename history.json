@@ -7165,6 +7165,24 @@
       ],
       "room": "hotel",
       "seed": 126842
+    },
+    {
+      "id": "L1rpnFhWHig",
+      "date": "2026-12-21 18:20",
+      "kind": "short",
+      "title": "The Treats Are GONE 😱 | Who Ate the Treats Ep 1",
+      "privacy": "public",
+      "cat": "nala",
+      "dog": "beagle",
+      "format": "catdog",
+      "gags": [
+        "food",
+        "treat"
+      ],
+      "room": "kitchen",
+      "seed": 575270,
+      "series": "treats",
+      "ep": 1
     }
   ]
 }
