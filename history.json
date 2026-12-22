@@ -7200,6 +7200,24 @@
       "room": "library",
       "seed": 379719,
       "part2_of": "dQf0Pagr3SY"
+    },
+    {
+      "id": "D6X_80sZQDw",
+      "date": "2026-12-22 14:19",
+      "kind": "short",
+      "title": "They Destroyed the Evidence ✉️ | Who Ate the Treats Ep 2",
+      "privacy": "public",
+      "cat": "nala",
+      "dog": "beagle",
+      "format": "catdog",
+      "gags": [
+        "mail",
+        "mirror"
+      ],
+      "room": "kitchen",
+      "seed": 85845,
+      "series": "treats",
+      "ep": 2
     }
   ]
 }
