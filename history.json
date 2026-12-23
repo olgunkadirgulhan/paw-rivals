@@ -7365,6 +7365,24 @@
       ],
       "room": "bathroom",
       "seed": 585058
+    },
+    {
+      "id": "EQa9Lhaxt7I",
+      "date": "2026-12-23 18:19",
+      "kind": "short",
+      "title": "The Trap Caught the Wrong One 🧶 | Who Ate the Treats Ep 4",
+      "privacy": "public",
+      "cat": "nala",
+      "dog": "beagle",
+      "format": "catdog",
+      "gags": [
+        "yarn",
+        "laser"
+      ],
+      "room": "kitchen",
+      "seed": 267915,
+      "series": "treats",
+      "ep": 4
     }
   ]
 }
