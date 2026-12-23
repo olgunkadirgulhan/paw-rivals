@@ -7383,6 +7383,23 @@
       "seed": 267915,
       "series": "treats",
       "ep": 4
+    },
+    {
+      "id": "TLKUqVtGzgI",
+      "date": "2026-12-23 19:20",
+      "kind": "short",
+      "title": "Cat Logic vs Dog Logic: Dinner & Fan 🤣",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "milo",
+      "dog": "max",
+      "gags": [
+        "food",
+        "p_fan",
+        "p_headphones"
+      ],
+      "room": "office",
+      "seed": 368243
     }
   ]
 }
