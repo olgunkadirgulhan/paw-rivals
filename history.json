@@ -7349,6 +7349,22 @@
         }
       ],
       "kurgu": "matchups"
+    },
+    {
+      "id": "AWM5L__HY8Y",
+      "date": "2026-12-23 14:20",
+      "kind": "short",
+      "title": "Team Cat or Team Dog? Thunder & Sushi 🤔",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "peanut",
+      "dog": "ace",
+      "gags": [
+        "thunder",
+        "p_sushi"
+      ],
+      "room": "bathroom",
+      "seed": 585058
     }
   ]
 }
