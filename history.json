@@ -7253,6 +7253,102 @@
       "seed": 632592,
       "series": "treats",
       "ep": 3
+    },
+    {
+      "id": "33lsaOb8EkY",
+      "date": "2026-12-23 01:29",
+      "kind": "episode",
+      "title": "Cat vs Dog: WHEN YOU BUILD A SNOWMAN, WHEN YOU POUR HOT TEA, WHEN THE CHRISTMAS LIGHTS BLINK & More ",
+      "privacy": "public",
+      "items": [
+        [
+          "p_snowman"
+        ],
+        [
+          "p_thermos"
+        ],
+        [
+          "p_xmaslights"
+        ],
+        [
+          "p_santahat"
+        ],
+        [
+          "p_uglysweater"
+        ],
+        [
+          "p_trafficcone"
+        ],
+        [
+          "p_scarf"
+        ],
+        [
+          "p_wateringcan"
+        ],
+        [
+          "p_sleepingbag"
+        ],
+        [
+          "p_catnip"
+        ],
+        [
+          "p_bowlingball"
+        ],
+        [
+          "p_pan"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "mochi",
+          "dog": "ace",
+          "gags": [
+            "p_snowman",
+            "p_thermos",
+            "p_xmaslights"
+          ],
+          "room": "living",
+          "seed": 801206
+        },
+        {
+          "format": "catdog",
+          "cat": "peanut",
+          "dog": "corgi",
+          "gags": [
+            "p_santahat",
+            "p_uglysweater",
+            "p_trafficcone"
+          ],
+          "room": "bedroom",
+          "seed": 832916
+        },
+        {
+          "format": "catdog",
+          "cat": "pumpkin",
+          "dog": "domino",
+          "gags": [
+            "p_scarf",
+            "p_wateringcan",
+            "p_sleepingbag"
+          ],
+          "room": "library",
+          "seed": 960138
+        },
+        {
+          "format": "catdog",
+          "cat": "biscotti",
+          "dog": "corgi",
+          "gags": [
+            "p_catnip",
+            "p_bowlingball",
+            "p_pan"
+          ],
+          "room": "hotel",
+          "seed": 148486
+        }
+      ],
+      "kurgu": "matchups"
     }
   ]
 }
