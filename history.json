@@ -7434,6 +7434,24 @@
       ],
       "room": "garage",
       "seed": 425421
+    },
+    {
+      "id": "AGnn4BXNFRk",
+      "date": "2026-12-24 19:20",
+      "kind": "short",
+      "title": "Somebody Is Lying 🐠 | Who Ate the Treats Ep 6",
+      "privacy": "public",
+      "cat": "nala",
+      "dog": "beagle",
+      "format": "catdog",
+      "gags": [
+        "fish",
+        "cup"
+      ],
+      "room": "kitchen",
+      "seed": 743285,
+      "series": "treats",
+      "ep": 6
     }
   ]
 }
