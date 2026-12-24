@@ -7418,6 +7418,22 @@
       "seed": 765563,
       "series": "treats",
       "ep": 5
+    },
+    {
+      "id": "_oG6XCUYIkw",
+      "date": "2026-12-24 18:19",
+      "kind": "short",
+      "title": "Team Cat or Team Dog? Glass & Sled 🤔",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "ziggy",
+      "dog": "goldie",
+      "gags": [
+        "cup",
+        "p_sled"
+      ],
+      "room": "garage",
+      "seed": 425421
     }
   ]
 }
