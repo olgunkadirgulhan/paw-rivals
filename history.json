@@ -7400,6 +7400,24 @@
       ],
       "room": "office",
       "seed": 368243
+    },
+    {
+      "id": "gH9G5MBbGfE",
+      "date": "2026-12-24 14:19",
+      "kind": "short",
+      "title": "Thunder Night: What Is in the Box? ⛈️ | Who Ate the Treats Ep 5",
+      "privacy": "public",
+      "cat": "nala",
+      "dog": "beagle",
+      "format": "catdog",
+      "gags": [
+        "thunder",
+        "box"
+      ],
+      "room": "kitchen",
+      "seed": 765563,
+      "series": "treats",
+      "ep": 5
     }
   ]
 }
