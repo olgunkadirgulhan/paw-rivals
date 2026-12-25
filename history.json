@@ -7452,6 +7452,102 @@
       "seed": 743285,
       "series": "treats",
       "ep": 6
+    },
+    {
+      "id": "qjKRh_Q1MRo",
+      "date": "2026-12-25 01:30",
+      "kind": "episode",
+      "title": "Mochi vs Bandit: Cat vs Dog Rivalry, 12 Rounds 🐱🐶 | Paw Rivals Ep 26",
+      "privacy": "public",
+      "items": [
+        [
+          "p_rollingpin"
+        ],
+        [
+          "p_iron"
+        ],
+        [
+          "p_sunhat"
+        ],
+        [
+          "p_toothbrush"
+        ],
+        [
+          "p_comb"
+        ],
+        [
+          "p_sponge"
+        ],
+        [
+          "p_sweater"
+        ],
+        [
+          "p_soap"
+        ],
+        [
+          "p_laptop"
+        ],
+        [
+          "p_guests"
+        ],
+        [
+          "p_magicwand"
+        ],
+        [
+          "p_clock"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "mochi",
+          "dog": "bandit",
+          "gags": [
+            "p_rollingpin",
+            "p_iron",
+            "p_sunhat"
+          ],
+          "room": "library",
+          "seed": 262021
+        },
+        {
+          "format": "catdog",
+          "cat": "mochi",
+          "dog": "bandit",
+          "gags": [
+            "p_toothbrush",
+            "p_comb",
+            "p_sponge"
+          ],
+          "room": "hotel",
+          "seed": 853951
+        },
+        {
+          "format": "catdog",
+          "cat": "mochi",
+          "dog": "bandit",
+          "gags": [
+            "p_sweater",
+            "p_soap",
+            "p_laptop"
+          ],
+          "room": "bedroom",
+          "seed": 270091
+        },
+        {
+          "format": "catdog",
+          "cat": "mochi",
+          "dog": "bandit",
+          "gags": [
+            "p_guests",
+            "p_magicwand",
+            "p_clock"
+          ],
+          "room": "diner",
+          "seed": 718272
+        }
+      ],
+      "kurgu": "rivalry"
     }
   ]
 }
