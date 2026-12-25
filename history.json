@@ -7582,6 +7582,22 @@
       "seed": 162701,
       "series": "treats",
       "ep": 7
+    },
+    {
+      "id": "N4jkPwcyfLQ",
+      "date": "2026-12-25 19:20",
+      "kind": "short",
+      "title": "Cat vs Dog: Pet Carrier & Microphone 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "storm",
+      "dog": "domino",
+      "gags": [
+        "p_carrier",
+        "p_microphone"
+      ],
+      "room": "bathroom",
+      "seed": 124806
     }
   ]
 }
