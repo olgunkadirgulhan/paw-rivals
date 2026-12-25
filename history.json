@@ -7564,6 +7564,24 @@
       ],
       "room": "living",
       "seed": 897245
+    },
+    {
+      "id": "PeZY6RbVLgE",
+      "date": "2026-12-25 18:19",
+      "kind": "short",
+      "title": "The Thief Was... 🥒 | Who Ate the Treats Ep 7",
+      "privacy": "public",
+      "cat": "nala",
+      "dog": "beagle",
+      "format": "catdog",
+      "gags": [
+        "cucumber",
+        "cake"
+      ],
+      "room": "kitchen",
+      "seed": 162701,
+      "series": "treats",
+      "ep": 7
     }
   ]
 }
