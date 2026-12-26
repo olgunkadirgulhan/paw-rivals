@@ -7633,6 +7633,24 @@
       ],
       "room": "library",
       "seed": 467666
+    },
+    {
+      "id": "g_LlzLckSFo",
+      "date": "2026-12-26 19:19",
+      "kind": "short",
+      "title": "The Dog Ruined Plan A and Plan B 📦 | Vet Day Ep 2",
+      "privacy": "public",
+      "cat": "ginger",
+      "dog": "goldie",
+      "format": "catdog",
+      "gags": [
+        "box",
+        "mail"
+      ],
+      "room": "bedroom",
+      "seed": 989078,
+      "series": "vetday",
+      "ep": 2
     }
   ]
 }
