@@ -7598,6 +7598,24 @@
       ],
       "room": "bathroom",
       "seed": 124806
+    },
+    {
+      "id": "N1AtctUBSEI",
+      "date": "2026-12-26 14:20",
+      "kind": "short",
+      "title": "The Cat Found the Vet Card 😨 | Vet Day Ep 1",
+      "privacy": "public",
+      "cat": "ginger",
+      "dog": "goldie",
+      "format": "catdog",
+      "gags": [
+        "p_vet",
+        "sunbeam"
+      ],
+      "room": "bedroom",
+      "seed": 551045,
+      "series": "vetday",
+      "ep": 1
     }
   ]
 }
