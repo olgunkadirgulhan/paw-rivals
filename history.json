@@ -7616,6 +7616,23 @@
       "seed": 551045,
       "series": "vetday",
       "ep": 1
+    },
+    {
+      "id": "YW6baf9Y8dQ",
+      "date": "2026-12-26 18:21",
+      "kind": "short",
+      "title": "Cats Do This, Dogs Do That: Vacuum & Holiday Guests 😂",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "bean",
+      "dog": "nugget",
+      "gags": [
+        "vacuum",
+        "p_guests",
+        "p_papercrown"
+      ],
+      "room": "library",
+      "seed": 467666
     }
   ]
 }
