@@ -7685,6 +7685,24 @@
       "seed": 254514,
       "series": "vetday",
       "ep": 3
+    },
+    {
+      "id": "NWNcshwZ5HQ",
+      "date": "2026-12-27 19:20",
+      "kind": "short",
+      "title": "CAT vs DOG (Goldfish & Backpack) 🐱🐶",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "storm",
+      "dog": "biscuit",
+      "gags": [
+        "fish",
+        "p_backpack",
+        "p_wrapping",
+        "p_duck"
+      ],
+      "room": "hotel",
+      "seed": 284505
     }
   ]
 }
