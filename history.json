@@ -7667,6 +7667,24 @@
       ],
       "room": "garage",
       "seed": 460771
+    },
+    {
+      "id": "1zUVMw8TEfI",
+      "date": "2026-12-27 18:19",
+      "kind": "short",
+      "title": "Playing Dead Did Not Work 😹 | Vet Day Ep 3",
+      "privacy": "public",
+      "cat": "ginger",
+      "dog": "goldie",
+      "format": "catdog",
+      "gags": [
+        "vacuum",
+        "ball"
+      ],
+      "room": "bedroom",
+      "seed": 254514,
+      "series": "vetday",
+      "ep": 3
     }
   ]
 }
