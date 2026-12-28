@@ -7799,6 +7799,24 @@
         }
       ],
       "kurgu": "tournament"
+    },
+    {
+      "id": "SpAUI01Ex0Q",
+      "date": "2026-12-28 14:19",
+      "kind": "short",
+      "title": "Thunder the Night Before the Vet ⛈️ | Vet Day Ep 4",
+      "privacy": "public",
+      "cat": "ginger",
+      "dog": "goldie",
+      "format": "catdog",
+      "gags": [
+        "thunder",
+        "bed"
+      ],
+      "room": "bedroom",
+      "seed": 378927,
+      "series": "vetday",
+      "ep": 4
     }
   ]
 }
