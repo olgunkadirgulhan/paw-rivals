@@ -7835,6 +7835,24 @@
       ],
       "room": "living",
       "seed": 561519
+    },
+    {
+      "id": "0yVG6t9r3tU",
+      "date": "2026-12-28 19:20",
+      "kind": "short",
+      "title": "First, a Bath 🛁 | Vet Day Ep 5",
+      "privacy": "public",
+      "cat": "ginger",
+      "dog": "goldie",
+      "format": "catdog",
+      "gags": [
+        "bath",
+        "bubbles"
+      ],
+      "room": "bedroom",
+      "seed": 447164,
+      "series": "vetday",
+      "ep": 5
     }
   ]
 }
