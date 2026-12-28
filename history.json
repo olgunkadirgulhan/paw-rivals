@@ -7817,6 +7817,24 @@
       "seed": 378927,
       "series": "vetday",
       "ep": 4
+    },
+    {
+      "id": "nKFfC_iSIO4",
+      "date": "2026-12-28 18:21",
+      "kind": "short",
+      "title": "Cats vs Dogs: Glass & Roses Edition 😹",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "shadow",
+      "dog": "husky",
+      "gags": [
+        "cup",
+        "p_roses",
+        "p_lantern",
+        "p_soap"
+      ],
+      "room": "living",
+      "seed": 561519
     }
   ]
 }
