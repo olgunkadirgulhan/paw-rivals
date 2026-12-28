@@ -7703,6 +7703,102 @@
       ],
       "room": "hotel",
       "seed": 284505
+    },
+    {
+      "id": "Tqqn6qE0enI",
+      "date": "2026-12-28 01:07",
+      "kind": "episode",
+      "title": "Cat vs Dog Tournament: Quarterfinals to the Final 🏆 | Paw Rivals Ep 27",
+      "privacy": "public",
+      "items": [
+        [
+          "thunder"
+        ],
+        [
+          "p_trumpet"
+        ],
+        [
+          "p_guitar"
+        ],
+        [
+          "p_fireworks"
+        ],
+        [
+          "p_lamp"
+        ],
+        [
+          "p_toymouse"
+        ],
+        [
+          "doorbell"
+        ],
+        [
+          "p_fruitbowl"
+        ],
+        [
+          "p_ornament"
+        ],
+        [
+          "cucumber"
+        ],
+        [
+          "p_cushion"
+        ],
+        [
+          "p_gumball"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "peanut",
+          "dog": "maple",
+          "gags": [
+            "thunder",
+            "p_trumpet",
+            "p_guitar"
+          ],
+          "room": "garage",
+          "seed": 47623
+        },
+        {
+          "format": "catdog",
+          "cat": "mochi",
+          "dog": "choco",
+          "gags": [
+            "p_fireworks",
+            "p_lamp",
+            "p_toymouse"
+          ],
+          "room": "library",
+          "seed": 30297
+        },
+        {
+          "format": "catdog",
+          "cat": "pumpkin",
+          "dog": "biscuit",
+          "gags": [
+            "doorbell",
+            "p_fruitbowl",
+            "p_ornament"
+          ],
+          "room": "garage",
+          "seed": 605
+        },
+        {
+          "format": "catdog",
+          "cat": "oreo",
+          "dog": "pepper",
+          "gags": [
+            "cucumber",
+            "p_cushion",
+            "p_gumball"
+          ],
+          "room": "bathroom",
+          "seed": 82052
+        }
+      ],
+      "kurgu": "tournament"
     }
   ]
 }
