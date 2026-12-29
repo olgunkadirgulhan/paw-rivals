@@ -7853,6 +7853,23 @@
       "seed": 447164,
       "series": "vetday",
       "ep": 5
+    },
+    {
+      "id": "EtCR6QhSB8M",
+      "date": "2026-12-29 14:21",
+      "kind": "short",
+      "title": "Cats vs Dogs: Vet Visit & Pillow Edition 😹",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "sage",
+      "dog": "corgi",
+      "gags": [
+        "p_vet",
+        "p_pillow",
+        "p_picklejar"
+      ],
+      "room": "living",
+      "seed": 355519
     }
   ]
 }
