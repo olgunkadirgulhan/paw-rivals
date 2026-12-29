@@ -7870,6 +7870,24 @@
       ],
       "room": "living",
       "seed": 355519
+    },
+    {
+      "id": "A26NzT7m880",
+      "date": "2026-12-29 18:20",
+      "kind": "short",
+      "title": "The Dog Failed the Eye Test 🔴 | Vet Day Ep 6",
+      "privacy": "public",
+      "cat": "ginger",
+      "dog": "goldie",
+      "format": "catdog",
+      "gags": [
+        "laser",
+        "treat"
+      ],
+      "room": "bedroom",
+      "seed": 316290,
+      "series": "vetday",
+      "ep": 6
     }
   ]
 }
