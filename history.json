@@ -7888,6 +7888,102 @@
       "seed": 316290,
       "series": "vetday",
       "ep": 6
+    },
+    {
+      "id": "j_H21engWoE",
+      "date": "2026-12-30 02:07",
+      "kind": "episode",
+      "title": "A Day With a Cat and a Dog: Morning to Night 🐱🐶 | Paw Rivals Ep 28",
+      "privacy": "public",
+      "items": [
+        [
+          "mail"
+        ],
+        [
+          "p_suitcase"
+        ],
+        [
+          "p_stickynotes"
+        ],
+        [
+          "box"
+        ],
+        [
+          "p_puzzle"
+        ],
+        [
+          "p_towel"
+        ],
+        [
+          "p_pinecone"
+        ],
+        [
+          "p_burger"
+        ],
+        [
+          "fish"
+        ],
+        [
+          "p_partyhat"
+        ],
+        [
+          "p_peach"
+        ],
+        [
+          "p_paperbag"
+        ]
+      ],
+      "parts": [
+        {
+          "format": "catdog",
+          "cat": "smokey",
+          "dog": "husky",
+          "gags": [
+            "mail",
+            "p_suitcase",
+            "p_stickynotes"
+          ],
+          "room": "diner",
+          "seed": 669489
+        },
+        {
+          "format": "catdog",
+          "cat": "storm",
+          "dog": "beagle",
+          "gags": [
+            "box",
+            "p_puzzle",
+            "p_towel"
+          ],
+          "room": "library",
+          "seed": 11014
+        },
+        {
+          "format": "catdog",
+          "cat": "peanut",
+          "dog": "teddy",
+          "gags": [
+            "p_pinecone",
+            "p_burger",
+            "fish"
+          ],
+          "room": "office",
+          "seed": 254775
+        },
+        {
+          "format": "catdog",
+          "cat": "pumpkin",
+          "dog": "cloud",
+          "gags": [
+            "p_partyhat",
+            "p_peach",
+            "p_paperbag"
+          ],
+          "room": "hotel",
+          "seed": 636261
+        }
+      ],
+      "kurgu": "day"
     }
   ]
 }
