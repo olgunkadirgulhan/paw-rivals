@@ -8139,6 +8139,23 @@
       "title": "The Elephant Found Something Scary in the Kitchen 🐘",
       "privacy": "public",
       "film": "03"
+    },
+    {
+      "id": "W2XbSspfpr8",
+      "date": "2027-01-01 19:21",
+      "kind": "short",
+      "title": "Cats vs Dogs: Thunder & Teddy Edition 😹",
+      "privacy": "public",
+      "format": "catdog",
+      "cat": "luna",
+      "dog": "ace",
+      "gags": [
+        "thunder",
+        "p_teddy",
+        "p_fan"
+      ],
+      "room": "bathroom",
+      "seed": 521885
     }
   ]
 }
