@@ -273,10 +273,10 @@ def metadata(plan, hist, rnd):
 
 
 def part2(hist, rnd, plan):
-    """2026-11-30: %15 olasılıkla son 200 videonun hitlerinden (≥3× ortanca) birinin devamı: aynı format + ilk iki durum,
+    """2027-01-01: %35 (11 devam: ortalama 6,7K ↔ 3,7K, ama medyan düşük: ya tutuyor ya tutmuyor). 2026-11-30: %15 olasılıkla son 200 videonun hitlerinden (≥3× ortanca) birinin devamı: aynı format + ilk iki durum,
     yeni karakter/oda/son. Her hit en fazla bir kez devam alır."""
     import statistics
-    if rnd.random() > 0.15 or len(_VIEWS) < 30:
+    if rnd.random() > 0.35 or len(_VIEWS) < 30:
         return None
     med = statistics.median(_VIEWS.values())
     done = {v.get('part2_of') for v in hist['videos']}
