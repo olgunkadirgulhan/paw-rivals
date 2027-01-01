@@ -2381,6 +2381,12 @@ def paw_vs(d, cx, cy):
         d.ellipse([cx + dx - 20, cy + dy - 22, cx + dx + 20, cy + dy + 22], fill=col, outline=ol, width=5)
 
 
+def cold():
+    """2027-01-01: açılış = sonraki bir durumun vurucu anı (iki hayvan birden), sesiyle. Dizide None. Ayrıntı: Bloop bloop.py cold()."""
+    if SER or not PLAN.get('cold', 1): return None
+    return PLAN['gags'][-1], max(0.0, min(LINE_AT - 0.1, NDUR - INTRO))
+
+
 def render_frame(i):
     T = i / FPS
     gags = [GAGS[k] for k in PLAN['gags']]
@@ -2389,8 +2395,10 @@ def render_frame(i):
     if T < INTRO:
         title = f'{A} VS {B}'; tstart = 0.0; g = gags[0]
         if SER: title = f"{SER[0]['name'].upper()} - EP {PLAN['ep']}"
+        c = cold()
+        if c: g = GAGS[c[0]]; tstart = -1.0
         for sp, y in ((top_sp, TOP), (bot_sp, TOP + PH)):
-            img = bg(g['wall'], sp); g['fn'](img, sp, -1, T); frame.paste(finish_panel(img, 0, T, False), (0, y))
+            img = bg(g['wall'], sp); sh = g['fn'](img, sp, c[1] + T if c else -1, T); frame.paste(finish_panel(img, sh if c else 0, T, False), (0, y))
     elif T < INTRO + GAG * len(gags):
         k = int((T - INTRO) // GAG); gl = T - INTRO - k * GAG; g = gags[k]
         title = g['title']; tstart = INTRO + k * GAG
@@ -2417,7 +2425,7 @@ def render_frame(i):
     d.rectangle([0, TOP + PH - 5, W, TOP + PH + 5], fill=DARK)
     paw_vs(d, W // 2, TOP + PH)                    # VS yerine pati izi
     put_text_px(frame, 'VS', W // 2, TOP + PH + 14, 44, (255, 255, 255))
-    if T < INTRO:
+    if T < INTRO and not cold():
         put_text_px(frame, SER[1]['hook'][0] if SER else A, W // 2, TOP + 300, 150, (255, 170, 80), scale=back(seg(T, 0.0, 0.25)), rot=-5, max_w=1000)
         put_text_px(frame, SER[1]['hook'][1] if SER else B, W // 2, TOP + PH + 300, 150, (120, 180, 255), scale=back(seg(T, 0.45, 0.7)), rot=5, max_w=1000)
     elif T >= INTRO + GAG * len(gags):
@@ -2469,7 +2477,15 @@ def audio_events():
     """(efektler, sesler): [(t0, dizi)], [(t0, dizi, tür)] — tür 'cat'/'dog' (dudak senkronu)."""
     A, B, Q, top_sp, bot_sp = FORMATS[PLAN['format']]
     fx, vox = [], []
-    for t0 in (0.0, 0.45): fx.append((t0, psfx('pop')))
+    c = cold()
+    if c:
+        for sp in (top_sp, bot_sp):
+            for ev in GAGS[c[0]][sp]:
+                if c[1] - 0.05 <= ev[0] < c[1] + INTRO - 0.1: fx.append((max(0.0, ev[0] - c[1]), psfx(ev[1], *ev[2:])))
+        x = line_clip(c[0], bot_sp)
+        if x is not None: vox.append((0.1, x[:int(SR * (INTRO - 0.1))], bot_sp))
+    else:
+        for t0 in (0.0, 0.45): fx.append((t0, psfx('pop')))
     for k, key in enumerate(PLAN['gags']):
         g = GAGS[key]; base = INTRO + k * GAG
         for ev in g[top_sp]: fx.append((base + ev[0], psfx(ev[1], *ev[2:])))
